@@ -31,8 +31,8 @@ As datas de c. 990, 1474, 1612, 1692, 1693, 1707 e 1752 vêm da obra original. A
 | Século XIV | Guerras das Comunidades do Norte |
 | 1471 a 1473 | Revolta da Moeda, dos duendes |
 | 1474 | Abertura de Gringotes, em Atlanta |
-| Século XVII | Guerra das Duas Coroas Mágicas, antes da criação do Ministério |
-| 1612 | Revolta dos duendes |
+| 1612 | Revolta dos duendes, com cerco a Hogsmeade |
+| Meados do século XVII | Guerra das Duas Coroas Mágicas, antes da criação do Ministério |
 | 1692 | Estatuto Internacional de Sigilo em Magia entra em vigor |
 | 1693 | Fundação do MACUSA |
 | 1707 | Criação do Ministério da Magia, aqui com sede em Atlanta |
