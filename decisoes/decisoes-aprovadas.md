@@ -18,15 +18,6 @@ Aprovadas em 26/12/2026.
 - O MACUSA existe e continua sendo o governo bruxo americano.
 - O St. Mungus existe, faz parte da história e atendeu os feridos de 1881.
 
-## Thomas Caliel Teodoro de Távora
-
-- Os Távora são uma família bruxa tradicional do Rio de Janeiro, Brasil.
-- Em 1856, o avô, Teodoro, é assassinado no Rio por uma organização das trevas que investigava. Thomas, com 8 anos, vê o crime.
-- A família foge para Atlanta. Por isso Thomas estuda em Hogwarts, e não em Castelobruxo.
-- Thomas enxerga testrálios, e seu patrono é um testrálio.
-- A organização atua em vários países e está por trás da Revolta das Fronteiras Mágicas, em 1881. Thomas descobre a ligação e prende os líderes, o que lhe rende a Ordem de Merlin.
-- O chefe do Departamento de Execução das Leis da Magia estava envolvido e cai. Thomas assume o cargo em 1882.
-- O ministro anterior abafou a conspiração e cai em 1889. Thomas se torna Ministro da Magia.
 
 ## Hogwarts de 1881 a 1890
 
@@ -67,6 +58,3 @@ Aprovadas em 26/12/2026.
 | Moderador | Guardião |
 | Suporte | Sentinela |
 | Aprendiz | Aprendiz |
-
-- Conselho Bruxo não é um cargo. É a reunião de Supremo, Arquimago e Conselheiro, mencionada como `@conselho`.
-- O bot do servidor se chama Pirraça e responde com a personalidade dele.
