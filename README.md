@@ -31,7 +31,7 @@ Os textos oficiais não são alterados sem nova aprovação. O histórico do Git
 | [História da Magia, Livro III](livros/livro-3-a-idade-media-e-a-fundacao-de-hogwarts.md) | 26/12/2026 |
 | [História da Magia, Livro IV](livros/livro-4-povos-magicos-criaturas-e-conflitos-sociais.md) | 26/12/2026 |
 | [História da Magia, Livro V](livros/livro-5-guerras-artes-das-trevas-e-grandes-conflitos.md) | 26/12/2026 |
-| [História da Magia, Livro VI](livros/livro-6-governo-leis-e-relacoes-internacionais.md), capítulos 1 a 6 e 13 a 20 | 26/12/2026 |
+| [História da Magia, Livro VI](livros/livro-6-governo-leis-e-relacoes-internacionais.md) | 26/12/2026 |
 | [História da Magia, Livro VII](livros/livro-7-historia-politica-e-sociedade-magica.md) | 26/12/2026 |
 | [História da Magia, Livro VIII](livros/livro-8-o-mundo-bruxo-em-1890.md) | 26/12/2026 |
 | [Leis avulsas](leis/leis-avulsas.md), de 1631 a 1890 | 26/12/2026 |

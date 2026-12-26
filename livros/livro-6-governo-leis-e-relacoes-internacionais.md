@@ -2,8 +2,6 @@
 
 Aprovado em 26/12/2026.
 
-**Aviso:** este arquivo traz os capítulos 1 a 6 e 13 a 20. Os capítulos 7 a 12 ainda não fazem parte do texto oficial.
-
 Thomas Caliel Teodoro de Távora
 
 Atlanta, 1885
@@ -203,6 +201,224 @@ Os nomes dos primeiros Ministros e o que cada um deles deixou ficam para o próx
 
 1. Os defensores do Conselho acertaram nas previsões. Isso prova que tinham razão?
 2. O que uma gaveta tem a ver com a justiça?
+
+## Capítulo 7: A Estrutura e os Departamentos do Ministério
+
+Quem entra no Ministério pela primeira vez costuma se perder. Quem trabalha nele há catorze anos também, mas aprendeu a andar como se soubesse o caminho.
+
+### Três partes
+
+**O gabinete.** É o Ministro e quem o ajuda a governar. O Subsecretário Sênior redige decretos e fala em nome do Ministro. O Subsecretário Júnior toma notas, e por isso é quem melhor sabe o que foi dito.
+
+**Os departamentos.** Fazem o trabalho de todos os dias. Cada um tem um chefe, e os maiores se dividem em seções.
+
+**Os Aurores.** Pertencem ao Departamento de Execução das Leis da Magia, mas têm chefe, treino e orgulho próprios. O capítulo 11 trata deles.
+
+### Os departamentos
+
+| Departamento | De que cuida |
+| --- | --- |
+| Execução das Leis da Magia | Crimes, prisões, julgamentos e uso indevido da magia |
+| Acidentes e Catástrofes Mágicas | Feitiços que deram errado e memória dos trouxas |
+| Regulamentação e Controle das Criaturas Mágicas | Animais, seres e espíritos |
+| Cooperação Internacional em Magia | Relações com outros governos bruxos |
+| Transportes Mágicos | Aparatação, Rede de Flu, vassouras e Chaves de Portal |
+| Jogos e Esportes Mágicos | Quadribol e outros motivos de briga |
+| Mistérios | Não informa |
+
+O terceiro nome da lista merece ser lido devagar. Um duende que queira apresentar uma queixa deve procurar o departamento que *controla criaturas*. Muitos preferem escrever ao Ministro.
+
+### Os que não falam
+
+Os funcionários do Departamento de Mistérios são chamados de Inomináveis. Entram por convite e juram silêncio. Almocei durante um ano com um deles. Sei que gostava de sopa.
+
+### Os que ninguém nota
+
+Um governo não anda sem quem carimbe, copie e arquive. Quando entrei, um velho escrivão me explicou que o Ministro decide, o chefe assina e ele encontra o papel. Se ele adoecesse, acrescentou, os outros dois não tinham decidido nada.
+
+**Para discutir**
+
+1. Que nome você daria ao departamento que trata com os outros povos?
+2. Um governo deve ter um departamento que não explica o que faz?
+
+## Capítulo 8: O Ministro da Magia e suas Responsabilidades
+
+O Ministro da Magia pode quase tudo. Este capítulo trata do *quase*.
+
+### O que ele faz
+
+O Ministro é escolhido por eleição. Dirige o Ministério, nomeia e demite os funcionários e publica decretos, que os bruxos devem cumprir. Recebe os governos estrangeiros. Quando uma decisão não cabe a ninguém, cabe a ele.
+
+O cargo acumulou poder aos poucos. Cada crise deu ao Ministro uma tarefa nova, e poucas foram devolvidas quando a crise passou.
+
+### A quem ele responde
+
+Acima do Ministro está o Wizengamot, que pode julgá-lo. Em cento e setenta e oito anos, isso nunca foi preciso. Alguns veem nisso a prova de que tivemos bons Ministros. Um historiador deve ao menos considerar outras explicações.
+
+Ele responde também aos eleitores, à opinião pública e à própria assinatura. A última é a que dura mais.
+
+### O decreto
+
+Um decreto pode ser escrito em uma noite. É a sua vantagem e o seu perigo. Uma lei discutida por muitos demora e costuma sair torta. Um decreto sai inteiro, com todos os defeitos de uma só pessoa.
+
+### Uma opinião de funcionário
+
+Quem trabalha perto do poder aprende a dizer *sim, Ministro* em vários tons. É preciso saber dizer também *não convém, Ministro*, e pôr por escrito o motivo. O atual ocupante do cargo, Lionel Thornbury, ouviu isso de mim algumas vezes. Continuo empregado, o que depõe a favor dele.
+
+Costumam me perguntar se eu gostaria de ser Ministro. Respondo que gosto de dormir.
+
+**Para discutir**
+
+1. Por que os poderes dados em uma crise raramente são devolvidos?
+2. Que outras explicações existem para nenhum Ministro ter sido julgado?
+
+## Capítulo 9: O Wizengamot e a Justiça Mágica
+
+O Livro III contou como o Wizengamot nasceu. Agora entraremos na sala.
+
+### A corte
+
+O Wizengamot é a suprema corte dos bruxos. É mais antigo do que o Ministério e fica acima dele. Reúne cerca de cinquenta membros, vestidos de cor de ameixa, com um W prateado no peito. As vestes são quentes no verão. Já vi um processo importante ser decidido mais depressa por causa disso.
+
+### Três tamanhos de julgamento
+
+A grande corte não se reúne por causa de uma vassoura.
+
+| Crime | Quem decide |
+| --- | --- |
+| Leve | Uma autoridade, na hora |
+| Médio | Uma comissão pequena |
+| Grave | O Wizengamot |
+
+A divisão segue o costume. As fronteiras entre as linhas não estão escritas com clareza em lugar nenhum, e pessoas acusadas da mesma coisa já foram parar em salas diferentes.
+
+### Um dia no tribunal
+
+O acusado se senta no centro, em uma cadeira com correntes. Ouve a acusação e vê as provas. Não há advogados entre nós. Ele fala por si e pode trazer testemunhas. No fim, quem preside pede que se levantem as mãos, primeiro pela absolvição e depois pela condenação.
+
+A ordem das perguntas importa. Um braço levantado cedo encoraja os vizinhos, e convém que o primeiro encorajamento seja o da liberdade.
+
+### Os limites da prova
+
+Uma varinha mostra os seus últimos feitiços, mas não diz de quem era a mão. Uma lembrança vista na Penseira pode ter sido alterada. O Veritaserum pode ser enganado por quem sabe resistir a ele. Nenhuma dessas coisas dispensa o tribunal de pensar.
+
+### O que me incomoda
+
+Um bruxo eloquente e bem-nascido se defende bem sozinho. Um rapaz assustado, que nunca falou diante de cinquenta pessoas, se defende mal, e às vezes é inocente. A mesma cadeira não trata os dois do mesmo modo.
+
+**Para discutir**
+
+1. A falta de advogados torna o julgamento mais simples ou mais injusto?
+2. Se uma varinha mostra o feitiço usado em um crime, o que ainda falta provar?
+
+## Capítulo 10: A História das Leis e dos Códigos Mágicos
+
+O estrangeiro que pede para ver o nosso código recebe um olhar de pena. Não temos um. Temos gavetas.
+
+### O que há nas gavetas
+
+| Data | Lei | Quem a fez |
+| --- | --- | --- |
+| 1631 | Proibição de varinhas a quem não é bruxo | Conselho dos Bruxos |
+| 1637 | Código de Conduta dos Lobisomens | Conselho dos Bruxos |
+| 1689 | Estatuto Internacional de Sigilo, em vigor desde 1692 | Confederação |
+| 1709 | Proibição da criação de dragões | Convenção dos Feiticeiros |
+| 1717 | Lei das Maldições Imperdoáveis | Ministério |
+| 1811 | Definição atual de ser | Ministério |
+| 1875 | Restrição da feitiçaria aos menores | Ministério |
+
+Entre uma data e outra há centenas de regras menores. Algumas se contradizem. Uma delas proíbe amarrar um hipogrifo diante da casa de um conselheiro, e não há conselheiros desde 1707.
+
+### Por que nunca se juntou tudo
+
+Houve pelo menos três tentativas. A primeira parou porque o encarregado morreu. A segunda, porque ninguém sabia onde estavam os originais. A terceira, porque alguém percebeu que uma lei clara limita também quem a aplica.
+
+### Quando a lei não previu
+
+O decreto de 1875 proíbe o menor de dezessete anos de fazer magia fora da escola. Quem o escreveu nunca imaginou que a escola pudesse fechar. Desde 1881, lida ao pé da letra, a lei proíbe uma geração inteira de aprender.
+
+O Departamento que dirijo não persegue a mãe que ensina o filho em casa, com cuidado e longe dos trouxas. Assumo a responsabilidade por escrever isso. Tolerar é um remédio fraco, porque depende de quem está na cadeira. O certo seria mudar o texto.
+
+### O que eu gostaria de ler
+
+Uma lei só, escrita de modo que um aluno do primeiro ano a entenda, com o crime de um lado e a pena do outro. Dirão que é simples demais para um assunto tão sério. Penso que é sério demais para ser escondido em gavetas.
+
+**Para discutir**
+
+1. Uma lei que ninguém consegue encontrar pode ser cobrada de alguém?
+2. O autor faz bem em não aplicar uma lei que considera errada? Compare com o que ele disse no Livro I.
+
+## Capítulo 11: A História dos Aurores e da Segurança Mágica
+
+O Livro V mostrou os Aurores em tempo de guerra. Falta contar de onde vieram e o que fazem quando ninguém está olhando.
+
+### Antes deles
+
+No tempo do Conselho, cada família cuidava dos seus. Quem tinha dinheiro contratava caçadores, pagos por cabeça. O sistema produzia muitas cabeças. Quando o Ministério foi criado, percebeu-se que a justiça não podia ser cobrada por peça.
+
+Os primeiros Aurores do Ministério foram doze, nomeados em 1708. Um era antigo caçador de recompensas e foi demitido no primeiro mês, por hábito.
+
+### A formação
+
+Hoje se exigem boas notas nos exames finais e três anos de treino. O candidato estuda duelo, disfarce, poções, venenos e leis. Muitos desistem na parte das leis. Fico aliviado quando desistem cedo.
+
+Depois do treino, o recruta acompanha um Auror experiente e não age sozinho. Acima estão os Aurores Seniores, o Vice-chefe e o Chefe.
+
+### Os outros guardas
+
+O público chama de Auror qualquer funcionário de capa. A maior parte da segurança, porém, é feita por outros:
+
+- os **agentes do esquadrão**, que patrulham, aplicam multas e separam brigas;
+- os **Obliviadores**, que apagam a memória dos trouxas;
+- os **Reversores**, que desfazem os feitiços que deram errado.
+
+Um Obliviador me contou que o mais difícil do seu trabalho é o dia seguinte, quando encontra na rua alguém que lhe fez confidências e já não o conhece.
+
+### Como se conduz um caso
+
+Recebe-se o alerta. Protegem-se os trouxas e o lugar. Busca-se, com ordem escrita. Examina-se a varinha. Prende-se, dizendo quem se é e por quê.
+
+Cada passo existe porque alguém, um dia, o pulou. O último foi acrescentado depois que uma senhora de noventa anos estuporou dois Aurores que tinham entrado na sua cozinha sem se apresentar. O tribunal deu razão a ela.
+
+**Para discutir**
+
+1. O que muda quando a justiça é paga por cabeça?
+2. Por que um Auror precisa estudar leis?
+
+## Capítulo 12: Azkaban e as Instituições Correcionais
+
+No Livro I, recusei-me a descrever Azkaban. O leitor do sexto ano logo terá idade para votar e talvez um dia julgue alguém. Precisa saber para onde estará mandando essa pessoa.
+
+### A ilha
+
+No século XV, um bruxo das trevas construiu uma fortaleza em uma ilha do mar do Norte e a escondeu. Atraía marinheiros trouxas e os torturava. Quando morreu, os feitiços que ocultavam o lugar se desfizeram, e os bruxos foram ver o que havia lá. Encontraram os dementadores. Os que entraram se recusaram a contar o resto.
+
+Pensou-se em destruir a fortaleza. Teve-se medo do que os dementadores fariam sem ela. Durante séculos, o Conselho escolheu não decidir.
+
+### Como se tornou prisão
+
+Antes de 1707, os condenados ficavam em pequenas prisões espalhadas, de onde fugiam com barulho. Cada fuga punha o segredo em perigo. O governo de Ambrose Thorncastle procurava um lugar distante e seguro, e alguém se lembrou da ilha. Já tinha muros. Já tinha guardas, que não dormiam nem cobravam salário.
+
+Quando a lei de 1717 mandou para lá quem lançasse uma Maldição Imperdoável, Azkaban já recebia presos.
+
+### O que ela faz
+
+Os dementadores se alimentam da alegria. Quem vive perto deles fica apenas com as piores lembranças. Muitos presos enlouquecem em poucos meses, e alguns deixam de comer. Não é um efeito indesejado da prisão. É assim que ela funciona.
+
+Existe ainda uma pena maior. O dementador pode sugar a alma do condenado pela boca, e o corpo continua a respirar. Chamam a isso *beijo*, por falta de coragem para um nome exato. Nunca o pedi. Não prometo ao leitor que nunca o pedirei, porque vi do que certos homens são capazes. Desejo apenas que a mão me trema.
+
+### As outras penas
+
+A maior parte dos condenados não vai para a ilha. Paga multa, perde o objeto ou fica sem a varinha por algum tempo. Nos casos piores, a varinha é quebrada. Um bruxo que perdeu a sua me disse que passou meses levando a mão ao bolso.
+
+### Uma pergunta incômoda
+
+Correcional vem de corrigir. Consultei os registros da ilha e não encontrei uma linha sobre alguém que tenha saído de lá melhor do que entrou. Homens que prendi estão em Azkaban, e um deles matou alguém que eu amava. Se eu, que tenho motivo para não perguntar, pergunto, o leitor também pode.
+
+**Para discutir**
+
+1. Uma prisão serve para castigar, proteger ou corrigir? O que Azkaban faz?
+2. O que você colocaria no lugar dela?
 
 ## Capítulo 13: O MACUSA e a Sociedade Mágica Americana
 
