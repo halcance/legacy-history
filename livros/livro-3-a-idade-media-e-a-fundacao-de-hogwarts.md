@@ -549,7 +549,7 @@ Um registro do século XIII conta que, em uma aldeia bruxa, a água de um poço 
 
 Nove anos depois, um curandeiro descobriu que a água tinha sido envenenada pelo curtume do próprio conselheiro. O registro termina com uma frase que copio inteira: *a viúva foi procurada e não foi achada*.
 
-Quando me perguntam por que insisto em que quem investiga não deve julgar, e em que ninguém deve ser juiz em causa própria, conto essa história.
+Quando me perguntam por que insisto em que ninguém deve ser juiz em causa própria, conto essa história.
 
 ### O Wizengamot
 
