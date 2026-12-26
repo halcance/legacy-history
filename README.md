@@ -1,17 +1,20 @@
 # Atlanta Legacy: textos oficiais
 
-Este repositório guarda somente o que o responsável pelo servidor aprovou para o universo do Atlanta Legacy. Se um texto está aqui, ele é oficial. Se não está, é proposta, mesmo que já tenha sido escrito ou discutido.
+Este repositório guarda somente textos já aprovados para o universo do Atlanta Legacy. Se um texto está aqui, ele é oficial. Se não está, é proposta, mesmo que já tenha sido escrito ou discutido.
+
+## Como usar estes textos
+
+Os textos daqui podem servir de base para novos livros e documentos. Não é preciso pedir autorização para consultá-los nem para escrever a partir deles.
+
+Um texto novo é proposta até entrar neste repositório. Ele não deve contradizer os oficiais: se houver conflito, vale o oficial, e a contradição deve ser apontada a quem está escrevendo.
 
 ## Como um texto entra
 
-1. O texto é escrito e entregue ao responsável pelo servidor fora deste repositório.
-2. O responsável lê e aprova o texto com suas próprias palavras. Discutir uma ideia não é aprová-la.
-3. O texto aprovado entra na pasta do seu assunto, com a data da aprovação no início.
-4. Se o responsável aprovar só uma parte, só essa parte entra.
+1. O texto é escrito e revisado fora deste repositório.
+2. Só o texto aprovado entra, na pasta do seu assunto, com a data da aprovação no início. Discutir uma ideia não é aprová-la.
+3. Se só uma parte for aprovada, só essa parte entra.
 
-Um texto oficial só muda com nova aprovação do responsável. O histórico do GitHub guarda as versões anteriores.
-
-Se um texto novo contradisser um oficial, vale o oficial até o responsável decidir. A contradição deve ser avisada a ele, nunca corrigida em silêncio.
+Os textos oficiais não são alterados sem nova aprovação. O histórico do GitHub guarda as versões anteriores.
 
 ## O que já é oficial
 
