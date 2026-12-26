@@ -516,8 +516,6 @@ O público imagina o Auror em combate. A maior parte dos dias é gasta em pergun
 4. O tribunal ouve os dois lados e decide.
 5. O condenado cumpre a pena.
 
-Quem investiga não julga. Quem julga não investiga. O leitor talvez ache que juntar as duas tarefas pouparia tempo. Pouparia, e foi feito muitas vezes. O Livro III traz alguns dos resultados.
-
 ### Azkaban
 
 A prisão dos bruxos fica em uma ilha, no mar do Norte, e é guardada por dementadores, criaturas que se alimentam da alegria. Não descreverei o lugar. Direi apenas que, na primeira vez em que levei um condenado até lá, eu tinha certeza da culpa dele, e que na volta conferi o processo inteiro outra vez.
