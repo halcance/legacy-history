@@ -74,6 +74,19 @@ As datas de c. 990, 1474, 1612, 1692, 1693, 1707 e 1752 vêm da obra original. A
 
 | Período | Ministro | Lembrado por |
 | --- | --- | --- |
+| 1707 a 1719 | Ambrose Thorncastle | Organizou o Ministério e proibiu as três Maldições Imperdoáveis, em 1717 |
+| 1719 a 1731 | Constance Wychmore | Criou os arquivos e proibiu os funcionários de levar papéis para casa |
+| 1731 a 1745 | Edmund Larkrise | Deu festas magníficas e distribuiu cargos entre os primos |
+| 1745 a 1753 | Silas Hargrove | Ignorou três petições dos duendes; caiu depois da Revolta de 1752 |
+| 1753 a 1766 | Philippa Norbrook | Reconstruiu o que a Revolta destruiu e exigiu exames para os cargos |
+| 1766 a 1779 | Augustin Morland | Reprimiu os outros povos com dureza e chamou isso de sossego |
+| 1779 a 1792 | Dorothea Ainsley | Aliviou parte das medidas de Morland; renunciou depois do desastre do torneio de 1792 |
+| 1792 a 1806 | Jasper Colborne | Manteve os bruxos fora das guerras dos trouxas, com êxito parcial |
+| 1806 a 1819 | Miriam Hathersage | Fez aprovar, em 1811, a definição atual de ser |
+| 1819 a 1833 | Tobias Renwick | Governou catorze anos sem uma única decisão que se possa citar |
+| 1833 a 1841 | Leopold Strand | Brigou com a França por causa de um dragão |
+| 1841 a 1850 | Winifred Oakhurst | Preparou o segredo para o tempo dos trens e do telégrafo |
+| 1850 a 1858 | Gideon Holloway | Cortou despesas e deixou os cofres cheios e os corredores sem velas |
 | 1858 a 1867 | Honora Pellwick | Governo de paz, com acordos entre bruxos e duendes |
 | 1867 a 1876 | Josiah Fairweather | Obras e dívidas; deixou o cargo desgastado |
 | 1876 a jun. 1889 | Lionel Thornbury | Escondeu o aviso de 1881 e manteve Hogwarts fechada |
