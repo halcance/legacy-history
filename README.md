@@ -18,6 +18,8 @@ Se um texto novo contradisser um oficial, vale o oficial até Magno decidir. A c
 | Documento | Aprovado em |
 |---|---|
 | [Decisões aprovadas](decisoes/decisoes-aprovadas.md) | 26/12/2026 |
+| [Cronologia oficial](cronologia/cronologia-oficial.md) | 26/12/2026 |
+| [História de Thomas de Távora](personagens/thomas-de-tavora.md) | 26/12/2026 |
 
 ## Pastas
 

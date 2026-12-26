@@ -28,11 +28,20 @@ Aprovadas por Magno Reis em 26/12/2026.
 - O chefe do Departamento de Execução das Leis da Magia estava envolvido e cai. Thomas assume o cargo em 1882.
 - O ministro anterior abafou a conspiração e cai em 1889. Thomas se torna Ministro da Magia.
 
-## Ministério e Hogwarts em 1890
+## Hogwarts de 1881 a 1890
 
-- O Ministério descobre que um professor tinha ligação com a organização e passa a desconfiar da escola e do seu ensino.
-- Um decreto permite ao Ministério nomear professores. Aurores e outros funcionários também podem dar aula quando faltar gente.
-- Thomas assume a cadeira de História da Magia no primeiro ano letivo do servidor.
+- Há um confronto só, a Revolta das Fronteiras Mágicas, em 1881. Ela atinge Hogwarts, mata professores e deixa o castelo amaldiçoado.
+- Hogwarts fica fechada de 1881 a 1890. O ministro anterior adia a reabertura para esconder provas. Em 1889 ele cai, e os cúmplices são presos.
+- Thomas reabre a escola em 1890, só para maiores de idade. Todos os alunos começam com 18 anos.
+- Várias pessoas se oferecem para ajudar Hogwarts por amor à escola, e a direção as contrata. Não há decreto do Ministério.
+- Thomas insiste em dar aula, e a direção permite com relutância. Ele vai por amor a Hogwarts e por interesse político. Não há prazo para ele sair.
+- O professor Binns não existe neste universo.
+
+## Personagens
+
+- Em 1890, todos os personagens ativos são originais e pertencem aos jogadores, inclusive a direção e os professores. Os nomes citados nas histórias servem de contexto.
+- Não há personagens aurores até a primeira turma se formar. Se houver, Magno orienta a lore.
+- Quem estudava em Hogwarts em 1881 terminou os estudos no exterior ou com tutores e não volta ao primeiro ano.
 
 ## Livros
 
@@ -40,6 +49,8 @@ Aprovadas por Magno Reis em 26/12/2026.
 - O Livro VII começa no século XVI.
 - A Revolta das Fronteiras Mágicas fica no fim das *Crônicas das Guerras Mágicas*.
 - Cada revolta dos duendes é contada em um livro só. Os outros apenas a citam.
+- Os capítulos sobre 1890 saem dos Livros I, IV e VII e passam para o oitavo.
+- O Livro V analisa as causas da Revolta de 1881, e as *Crônicas* narram os fatos.
 
 ## Equipe no Discord
 
