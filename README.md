@@ -38,6 +38,7 @@ Os textos oficiais não são alterados sem nova aprovação. O histórico do Git
 | [Crimes e Penas](leis/crimes-e-penas.md), Decreto nº 4/1890 | 26/12/2026 |
 | [Código do Ministério da Magia de Atlanta](ministerio/codigo-do-ministerio.md) | 26/12/2026 |
 | [Regimento de Hogwarts](hogwarts/regimento-de-hogwarts.md) | 26/12/2026 |
+| [Regimento do St. Mungus](st-mungus/regimento-do-st-mungus.md) | 26/12/2026 |
 
 ## Pastas
 
