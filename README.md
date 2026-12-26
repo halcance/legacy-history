@@ -32,6 +32,7 @@ Os textos oficiais não são alterados sem nova aprovação. O histórico do Git
 | [História da Magia, Livro IV](livros/livro-4-povos-magicos-criaturas-e-conflitos-sociais.md) | 26/12/2026 |
 | [História da Magia, Livro V](livros/livro-5-guerras-artes-das-trevas-e-grandes-conflitos.md) | 26/12/2026 |
 | [História da Magia, Livro VI](livros/livro-6-governo-leis-e-relacoes-internacionais.md), capítulos 1 a 6 e 13 a 20 | 26/12/2026 |
+| [História da Magia, Livro VII](livros/livro-7-historia-politica-e-sociedade-magica.md) | 26/12/2026 |
 
 ## Pastas
 
