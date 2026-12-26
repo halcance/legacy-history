@@ -61,6 +61,15 @@ As quatro primeiras datas vêm da obra original. As demais são do nosso univers
 | Ago. 1890 | A direção aceita Thomas como professor, com relutância |
 | 1º set. 1890 | Hogwarts reabre com alunos de 18 anos; início do RP |
 
+## Ministros antes de Thomas
+
+| Período | Ministro | Lembrado por |
+| --- | --- | --- |
+| 1858 a 1867 | Honora Pellwick | Governo de paz, com acordos entre bruxos e duendes |
+| 1867 a 1876 | Josiah Fairweather | Obras e dívidas; deixou o cargo desgastado |
+| 1876 a jun. 1889 | Lionel Thornbury | Escondeu o aviso de 1881 e manteve Hogwarts fechada |
+| Jun. a dez. 1889 | Conselho interino do Wizengamot | Conduziu as prisões e a eleição |
+
 ## Decisões sobre os livros
 
 - **1890:** os capítulos sobre esse ano saem dos Livros I, IV e VII e passam para o oitavo livro.
