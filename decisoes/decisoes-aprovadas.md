@@ -40,7 +40,7 @@ Aprovadas em 26/12/2026.
 ## Personagens
 
 - Em 1890, todos os personagens ativos são originais e pertencem aos jogadores, inclusive a direção e os professores. Os nomes citados nas histórias servem de contexto.
-- Não há personagens aurores até a primeira turma se formar. Se houver, o responsável pelo servidor orienta a lore.
+- Não há personagens aurores até a primeira turma se formar. Se houver, a lore recebe orientação própria.
 - Quem estudava em Hogwarts em 1881 terminou os estudos no exterior ou com tutores e não volta ao primeiro ano.
 
 ## Livros

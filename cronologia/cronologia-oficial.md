@@ -16,7 +16,7 @@ O RP começa em 1º de setembro de 1890. Livros, leis e documentos do servidor d
 - Em 1890, todos os personagens ativos são originais e pertencem aos jogadores, inclusive a direção e os professores de Hogwarts. Os nomes citados na história servem só de contexto.
 - Várias pessoas se ofereceram para ajudar Hogwarts por amor à escola, e a direção as contratou. Não houve decreto do Ministério.
 - Thomas dá aula por amor a Hogwarts e por interesse político. Não há prazo definido para ele sair.
-- Não há personagens aurores até a primeira turma se formar. Exceções são orientadas pelo responsável pelo servidor.
+- Não há personagens aurores até a primeira turma se formar. Exceções recebem orientação própria.
 - Quem estudava em Hogwarts em 1881 terminou os estudos no exterior ou com tutores e não volta ao primeiro ano.
 
 ## Linha do tempo
