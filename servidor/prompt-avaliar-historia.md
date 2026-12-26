@@ -1,6 +1,6 @@
 # Prompt da staff: avaliar a lore de um jogador
 
-Aprovado por Magno Reis em 26/12/2026.
+Aprovado em 26/12/2026.
 
 Este prompt compara a história enviada na allowlist com a lore do servidor e sugere um veredito. Ele avalia o nome, a idade e a história. As perguntas de regras continuam com a staff. A decisão final é sempre da staff. O prompt é de uso interno.
 

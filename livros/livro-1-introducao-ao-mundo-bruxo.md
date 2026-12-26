@@ -1,6 +1,6 @@
 # História da Magia, Livro I: Introdução ao Mundo Bruxo
 
-Aprovado por Magno Reis em 26/12/2026.
+Aprovado em 26/12/2026.
 
 Thomas Caliel Teodoro de Távora
 

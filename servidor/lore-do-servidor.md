@@ -1,6 +1,6 @@
 # A volta de Hogwarts
 
-Aprovado por Magno Reis em 26/12/2026.
+Aprovado em 26/12/2026.
 
 É 1º de setembro de 1890. Depois de nove anos fechada, Hogwarts abre as portas, e o seu personagem está entre os que vão entrar. Esta é a história que todos no mundo bruxo conhecem.
 

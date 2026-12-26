@@ -1,6 +1,6 @@
 # Thomas Caliel Teodoro de Távora: a história
 
-Aprovado por Magno Reis em 26/12/2026.
+Aprovado em 26/12/2026.
 
 Thomas é o Ministro da Magia de Atlanta em 1890 e também o professor de História da Magia de Hogwarts.
 
