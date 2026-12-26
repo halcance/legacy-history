@@ -21,13 +21,16 @@ O RP começa em 1º de setembro de 1890. Livros, leis e documentos do servidor d
 
 ## Linha do tempo
 
-As datas de c. 990, 1612, 1692, 1693, 1707 e 1752 vêm da obra original. As demais são do nosso universo.
+As datas de c. 990, 1474, 1612, 1692, 1693, 1707 e 1752 vêm da obra original. As demais são do nosso universo.
 
 | Data | Acontecimento |
 | --- | --- |
 | c. 990 | Fundação de Hogwarts |
 | Século XII | Guerra dos Territórios Encantados |
+| 1214 a 1217 | Revolta das Forjas, dos duendes |
 | Século XIV | Guerras das Comunidades do Norte |
+| 1471 a 1473 | Revolta da Moeda, dos duendes |
+| 1474 | Abertura de Gringotes, em Atlanta |
 | Século XVII | Guerra das Duas Coroas Mágicas, antes da criação do Ministério |
 | 1612 | Revolta dos duendes |
 | 1692 | Estatuto Internacional de Sigilo em Magia entra em vigor |

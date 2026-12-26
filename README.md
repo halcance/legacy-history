@@ -28,6 +28,7 @@ Os textos oficiais não são alterados sem nova aprovação. O histórico do Git
 | [Índices de História da Magia](livros/indices.md) | 26/12/2026 |
 | [História da Magia, Livro I](livros/livro-1-introducao-ao-mundo-bruxo.md) | 26/12/2026 |
 | [História da Magia, Livro II](livros/livro-2-civilizacoes-e-povos-da-antiguidade-magica.md) | 26/12/2026 |
+| [História da Magia, Livro III](livros/livro-3-a-idade-media-e-a-fundacao-de-hogwarts.md) | 26/12/2026 |
 
 ## Pastas
 
