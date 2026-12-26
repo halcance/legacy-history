@@ -35,6 +35,8 @@ Os textos oficiais não são alterados sem nova aprovação. O histórico do Git
 | [História da Magia, Livro VII](livros/livro-7-historia-politica-e-sociedade-magica.md) | 26/12/2026 |
 | [História da Magia, Livro VIII](livros/livro-8-o-mundo-bruxo-em-1890.md) | 26/12/2026 |
 | [Leis avulsas](leis/leis-avulsas.md), de 1631 a 1890 | 26/12/2026 |
+| [Crimes e Penas](leis/crimes-e-penas.md), Decreto nº 4/1890 | 26/12/2026 |
+| [Código do Ministério da Magia de Atlanta](ministerio/codigo-do-ministerio.md) | 26/12/2026 |
 
 ## Pastas
 
@@ -47,7 +49,7 @@ Cada pasta é criada quando o primeiro texto dela for aprovado.
 | `personagens/` | Histórias e biografias |
 | `servidor/` | Lore para os jogadores e material da staff |
 | `livros/` | Índices e livros de História da Magia, e obras complementares |
-| `leis/` | Constituição mágica, leis e decretos |
+| `leis/` | Leis e decretos |
 | `ministerio/` | Regras, cargos e funções |
 | `hogwarts/` | Regras e organização da escola |
 | `st-mungus/` | Regras e organização do hospital |
