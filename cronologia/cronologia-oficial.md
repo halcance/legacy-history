@@ -68,6 +68,7 @@ As datas de c. 990, 1474, 1612, 1692, 1693, 1707 e 1752 vêm da obra original. A
 | Jan. a ago. 1890 | Quebra-feitiços limpam o castelo; voluntários se oferecem para ajudar a escola |
 | Ago. 1890 | A direção aceita Thomas como professor, com relutância |
 | Ago. 1890 | Livro VIII |
+| 31 ago. 1890 | Os membros do Wizengamot deixam as cadeiras, porque quem governou em 1889 não deve julgar; a corte fica vazia |
 | 1º set. 1890 | Hogwarts reabre com alunos de 18 anos; início do RP |
 
 ## Ministros antes de Thomas
