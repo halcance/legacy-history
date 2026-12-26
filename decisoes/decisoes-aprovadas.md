@@ -45,12 +45,16 @@ Aprovadas por Magno Reis em 26/12/2026.
 
 ## Livros
 
-- A coleção principal, *História da Magia*, tem sete livros, que terminam antes de 1890. Um oitavo livro trata só de 1890.
+- A coleção principal, *História da Magia*, tem sete livros, que terminam antes de 1890. Um oitavo livro, de agosto de 1890, revê os anos de 1881 a 1889 e trata de 1890 até a véspera da reabertura.
 - O Livro VII começa no século XVI.
 - A Revolta das Fronteiras Mágicas fica no fim das *Crônicas das Guerras Mágicas*.
 - Cada revolta dos duendes é contada em um livro só. Os outros apenas a citam.
 - Os capítulos sobre 1890 saem dos Livros I, IV e VII e passam para o oitavo.
 - O Livro V analisa as causas da Revolta de 1881, e as *Crônicas* narram os fatos.
+- As *Crônicas* são de 1890 e já contam a verdade sobre Harrowgate.
+- Thomas assina só os oito livros principais. As doze obras complementares têm outros autores.
+- Os Ministros da Magia de 1707 a 1858 têm nomes originais, criados quando o Livro VII for escrito.
+- Os capítulos e a divisão dos assuntos estão nos [índices](../livros/indices.md).
 
 ## Equipe no Discord
 

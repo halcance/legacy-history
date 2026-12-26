@@ -18,7 +18,7 @@ Thomas é o Ministro da Magia de Atlanta em 1890 e também o professor de Histó
 | Em Hogwarts | Professor de História da Magia, desde a reabertura em 1890 |
 | Carreira anterior | Auror (1871 a 1881) e chefe do Departamento de Execução das Leis da Magia (1882 a 1889) |
 | Honraria | Ordem de Merlin, Primeira Classe (1881) |
-| Obra | *História da Magia*, sete volumes (1872 a 1888) |
+| Obra | *História da Magia*, oito volumes (1872 a 1890) |
 
 ## I. A casa do Cosme Velho (1848 a 1856)
 
