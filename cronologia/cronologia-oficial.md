@@ -10,7 +10,7 @@ O RP começa em 1º de setembro de 1890. Livros, leis e documentos do servidor d
 - O MACUSA existe e é o governo bruxo dos Estados Unidos.
 - Personagens de Harry Potter não aparecem nem são interpretados. Figuras históricas, como os fundadores, Merlin e Flamel, podem ser citadas.
 - Ranrok e a rebelião dele não existem aqui.
-- Os sete livros de *História da Magia* param antes de 1890. Um oitavo livro trata desse ano.
+- Os sete livros de *História da Magia* param antes de 1890. Um oitavo livro revê 1881 a 1889 e trata desse ano.
 - Hogwarts ficou fechada de 1881 a 1890, por causa da Revolta das Fronteiras Mágicas. Há um confronto só.
 - Todos os alunos começam com 18 anos, no primeiro ano. A reabertura só admite maiores de idade, por segurança.
 - Em 1890, todos os personagens ativos são originais e pertencem aos jogadores, inclusive a direção e os professores de Hogwarts. Os nomes citados na história servem só de contexto.
@@ -21,14 +21,19 @@ O RP começa em 1º de setembro de 1890. Livros, leis e documentos do servidor d
 
 ## Linha do tempo
 
-As quatro primeiras datas vêm da obra original. As demais são do nosso universo.
+As datas de c. 990, 1612, 1692, 1693, 1707 e 1752 vêm da obra original. As demais são do nosso universo.
 
 | Data | Acontecimento |
 | --- | --- |
 | c. 990 | Fundação de Hogwarts |
+| Século XII | Guerra dos Territórios Encantados |
+| Século XIV | Guerras das Comunidades do Norte |
+| Século XVII | Guerra das Duas Coroas Mágicas, antes da criação do Ministério |
+| 1612 | Revolta dos duendes |
 | 1692 | Estatuto Internacional de Sigilo em Magia entra em vigor |
 | 1693 | Fundação do MACUSA |
 | 1707 | Criação do Ministério da Magia, aqui com sede em Atlanta |
+| 1752 | Revolta dos duendes, com apoio de lobisomens |
 | 14 mar. 1848 | Thomas nasce no Rio de Janeiro |
 | 1854 | Teodoro de Távora começa a investigar a Irmandade do Marco Partido |
 | 17 ago. 1856 | Casimir Vorlund assassina Teodoro no Rio, diante de Thomas |
@@ -59,6 +64,7 @@ As quatro primeiras datas vêm da obra original. As demais são do nosso univers
 | 1º jan. 1890 | Thomas toma posse e manda reabrir Hogwarts |
 | Jan. a ago. 1890 | Quebra-feitiços limpam o castelo; voluntários se oferecem para ajudar a escola |
 | Ago. 1890 | A direção aceita Thomas como professor, com relutância |
+| Ago. 1890 | Livro VIII |
 | 1º set. 1890 | Hogwarts reabre com alunos de 18 anos; início do RP |
 
 ## Ministros antes de Thomas

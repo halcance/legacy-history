@@ -22,6 +22,7 @@ Se um texto novo contradisser um oficial, vale o oficial até Magno decidir. A c
 | [História de Thomas de Távora](personagens/thomas-de-tavora.md) | 26/12/2026 |
 | [Lore do servidor](servidor/lore-do-servidor.md) | 26/12/2026 |
 | [Prompt da staff para avaliar histórias](servidor/prompt-avaliar-historia.md) | 26/12/2026 |
+| [Índices de História da Magia](livros/indices.md) | 26/12/2026 |
 
 ## Pastas
 
