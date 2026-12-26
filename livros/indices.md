@@ -1,6 +1,6 @@
 # Índices de História da Magia
 
-Aprovado por Magno Reis em 26/12/2026.
+Aprovado em 26/12/2026.
 
 A coleção tem oito livros principais e doze obras complementares. As notas orientam quem escreve e citam segredos da lore, por isso este documento é de uso interno.
 

@@ -1,6 +1,6 @@
 # Decisões aprovadas
 
-Aprovadas por Magno Reis em 26/12/2026.
+Aprovadas em 26/12/2026.
 
 ## Regras do universo
 
@@ -40,7 +40,7 @@ Aprovadas por Magno Reis em 26/12/2026.
 ## Personagens
 
 - Em 1890, todos os personagens ativos são originais e pertencem aos jogadores, inclusive a direção e os professores. Os nomes citados nas histórias servem de contexto.
-- Não há personagens aurores até a primeira turma se formar. Se houver, Magno orienta a lore.
+- Não há personagens aurores até a primeira turma se formar. Se houver, o responsável pelo servidor orienta a lore.
 - Quem estudava em Hogwarts em 1881 terminou os estudos no exterior ou com tutores e não volta ao primeiro ano.
 
 ## Livros
