@@ -38,7 +38,7 @@ Uma geração cresceu ouvindo os mais velhos falarem de uma escola que ela não 
 
 No começo de 1889, um aviso esquecido apareceu nos arquivos do Ministério. Tinha sido escrito antes da Revolta e não trazia assinatura. Thornbury sabia que Hogwarts seria atacada e não fez nada.
 
-Havia mais. A maldição podia ter sido desfeita em poucos meses. O Ministro manteve a escola fechada para esconder as provas que estavam lá dentro. Elas mostravam quem abrira os portões: Edgar Harrowgate, professor de História da Magia, homenageado como herói e dado como morto por oito anos. Ele estava vivo, e está foragido até hoje.
+Havia mais. A maldição podia ter sido desfeita em poucos meses. O Ministro manteve a escola fechada para esconder as provas que estavam lá dentro. Elas mostravam quem abrira os portões: Edgar Harrowgate, professor de Defesa Contra as Artes das Trevas, homenageado como herói e dado como morto por oito anos. Ele estava vivo, e está foragido até hoje.
 
 Thornbury renunciou em junho. Funcionários do Ministério, curandeiros do St. Mungus e professores foram presos como cúmplices. Em novembro, o mundo bruxo elegeu um novo Ministro, Thomas de Távora.
 
