@@ -110,7 +110,7 @@ Eu ainda tinha na estante, no ano passado, um livro com a letra dele na margem.
 
 ### O professor
 
-Edgar Harrowgate ensinou História da Magia em Hogwarts durante muitos anos. Era paciente, engraçado e exigente. Eu gostaria de dizer ao leitor que sempre houve nele alguma coisa estranha. Seria mentira. Muitos dos seus alunos o consideravam o melhor professor da escola.
+Edgar Harrowgate ensinou Defesa contra as Artes das Trevas em Hogwarts durante muitos anos. Era paciente, engraçado e exigente. Eu gostaria de dizer ao leitor que sempre houve nele alguma coisa estranha. Seria mentira. Muitos dos seus alunos o consideravam o melhor professor da escola.
 
 ### O que foi provado
 
@@ -126,7 +126,7 @@ O nome dele foi gravado em uma placa, junto aos dos colegas que ajudou a matar. 
 
 ### O que não sabemos
 
-Não sabemos onde ele está, quem o ajudou, nem por que fez o que fez. As cartas mostram que servia à Irmandade. Não explicam como um homem que ensinava as causas das guerras escolheu começar uma. Desconfie de quem oferecer uma explicação simples.
+Não sabemos onde ele está, quem o ajudou, nem por que fez o que fez. As cartas mostram que servia à Irmandade. Não explicam como um homem que ensinava os alunos a se defender das trevas escolheu servir a elas. Desconfie de quem oferecer uma explicação simples.
 
 Também não me pergunte se é possível ter sido um bom professor e ter feito aquilo. É a pergunta que mais ouço dos antigos alunos dele, e nenhum de nós tem resposta.
 

@@ -70,7 +70,7 @@ Thomas foi enviado às ruínas do primeiro posto. A prova contra os duendes era 
 
 Ele refez cada ataque da mesma forma, e todos levaram aos nomes do caderno. A Irmandade forjava as agressões, armava os dois lados e esperava que os governos bruxos caíssem tentando conter a guerra.
 
-Na noite de 5 de julho, a guerra chegou a Hogwarts. Os alunos já tinham partido para as férias, mas os professores estavam lá. Alguém abriu os portões por dentro. Os professores que ficaram para defender o castelo morreram, quase todos no Salão Principal. Ao recuar, os atacantes cravaram no chão um marco de pedra rachado, e dele se espalhou uma maldição que tomou corredores, escadas e torres. Entre os nomes gravados na placa dos mortos estava o de Edgar Harrowgate, professor de História da Magia. O corpo dele nunca foi encontrado.
+Na noite de 5 de julho, a guerra chegou a Hogwarts. Os alunos já tinham partido para as férias, mas os professores estavam lá. Alguém abriu os portões por dentro. Os professores que ficaram para defender o castelo morreram, quase todos no Salão Principal. Ao recuar, os atacantes cravaram no chão um marco de pedra rachado, e dele se espalhou uma maldição que tomou corredores, escadas e torres. Entre os nomes gravados na placa dos mortos estava o de Edgar Harrowgate, professor de Defesa contra as Artes das Trevas. O corpo dele nunca foi encontrado.
 
 Os pedidos de prisão, porém, sumiam na mesa do seu superior, Mortimer Crowhurst, chefe do Departamento de Execução das Leis da Magia. Crowhurst também estava no caderno. Thomas acreditava na hierarquia mais do que em quase tudo, e passou uma noite inteira diante da decisão. De manhã, levou as provas diretamente ao Wizengamot, a suprema corte dos bruxos.
 
@@ -143,7 +143,7 @@ Estas pessoas existem só como contexto histórico. Quem vive a história em 189
 | Casimir Vorlund | Líder da Irmandade e assassino de Teodoro | Preso em Azkaban |
 | Mortimer Crowhurst | Ex-chefe do Departamento de Execução das Leis da Magia | Preso em Azkaban |
 | Lionel Thornbury | Ministro anterior | Renunciou em 1889 |
-| Edgar Harrowgate | Ex-professor de História da Magia | Foragido |
+| Edgar Harrowgate | Ex-professor de Defesa contra as Artes das Trevas | Foragido |
 
 ## Ganchos para o RP
 

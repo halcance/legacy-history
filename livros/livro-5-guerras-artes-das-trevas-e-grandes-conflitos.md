@@ -467,7 +467,7 @@ Discute-se se a Revolta teria acontecido sem a Irmandade. Alguns colegas pensam 
 
 ### Edgar Harrowgate
 
-Entre os mortos de Hogwarts está o professor de História da Magia, Edgar Harrowgate, cujo corpo não foi encontrado. O nome dele está gravado na placa, com o dos colegas. Eu gostaria de saber o que ele diria deste capítulo.
+Entre os mortos de Hogwarts está o professor de Defesa contra as Artes das Trevas, Edgar Harrowgate, cujo corpo não foi encontrado. O nome dele está gravado na placa, com o dos colegas. Eu gostaria de saber o que ele diria deste capítulo.
 
 **Para discutir**
 
