@@ -327,7 +327,7 @@ Durante quase novecentos anos, Hogwarts abriu as portas em setembro. Sobreviveu 
 
 ### O que aconteceu
 
-Na noite de 5 de julho de 1881, a Irmandade do Marco Partido atacou o castelo. Os alunos estavam em casa, de férias. Os professores que ficaram para defendê-lo morreram, quase todos no Salão Principal. Entre eles estava Edgar Harrowgate, de História da Magia. Ao recuar, os atacantes cravaram no chão um marco de pedra rachado, e dele se espalhou uma maldição por corredores, escadas e torres.
+Na noite de 5 de julho de 1881, a Irmandade do Marco Partido atacou o castelo. Os alunos estavam em casa, de férias. Os professores que ficaram para defendê-lo morreram, quase todos no Salão Principal. Entre eles estava Edgar Harrowgate, de Defesa contra as Artes das Trevas. Ao recuar, os atacantes cravaram no chão um marco de pedra rachado, e dele se espalhou uma maldição por corredores, escadas e torres.
 
 ### Por que continua fechada
 

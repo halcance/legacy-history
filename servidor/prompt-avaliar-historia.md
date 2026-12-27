@@ -35,7 +35,7 @@ FATOS DO SERVIDOR
 - 1881 a 1890: Hogwarts fechada. Ninguém entrou nem se formou nesse período. A última turma saiu em junho de 1881.
 - Nesses anos, famílias ricas pagaram tutores ou mandaram os filhos ao exterior, e as outras ensinaram em casa. Muitos nascidos-trouxas ficaram sem explicação.
 - 1889: um aviso sem assinatura revela que o Ministro Lionel Thornbury sabia do ataque. Ele manteve a escola fechada para esconder provas e renuncia em junho. Cúmplices do Ministério, do St. Mungus e de Hogwarts são presos.
-- Edgar Harrowgate, professor de História da Magia, abriu os portões em 1881. Foi dado como morto até 1889. Está foragido.
+- Edgar Harrowgate, professor de Defesa contra as Artes das Trevas, abriu os portões em 1881. Foi dado como morto até 1889. Está foragido.
 - Novembro de 1889: um novo Ministro é eleito, Thomas de Távora. Em 1890, ele manda reabrir Hogwarts.
 - 1890: várias pessoas se oferecem para ajudar a escola por amor a ela, e a direção as contrata.
 - A reabertura só admite maiores de idade. Todos os alunos têm 18 anos e entram no primeiro ano.
