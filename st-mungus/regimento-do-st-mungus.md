@@ -1,6 +1,6 @@
 # Regimento do Hospital St. Mungus para Doenças e Acidentes Mágicos
 
-Aprovado em 26/12/2026.
+Aprovado em 26/12/2026. Artigos 1º, 2º, 3º, 10 e 11 alterados em 28/12/2026.
 
 **Direção do St. Mungus**
 
@@ -14,15 +14,16 @@ Ele vale para quem trabalha no St. Mungus, para quem é tratado nele e para quem
 
 **Art. 1º** Os cargos do St. Mungus, do maior para o menor, são:
 
-1. **Direção:** governa o hospital, contrata e demite, e autoriza os tratamentos arriscados.
+1. **Direção:** governa o hospital, contrata e demite, autoriza os tratamentos arriscados e decide quem sobe de cargo.
 2. **Curandeiro-chefe:** organiza os plantões, ensina os aprendizes e assume os casos mais difíceis.
-3. **Curandeiro:** examina, trata, prepara poções e dá alta.
-4. **Aprendiz de curandeiro:** cuida sozinho dos casos leves. Nos outros, ajuda um curandeiro.
-5. **Atendente:** recebe quem chega, abre a ficha, guarda os pertences e cuida das visitas.
+3. **Medbruxo:** curandeiro experiente, que atende as emergências fora do hospital.
+4. **Curandeiro:** examina, trata, prepara poções e dá alta.
+5. **Aprendiz de curandeiro:** cuida sozinho dos casos leves. Nos outros, ajuda um curandeiro.
+6. **Estagiário:** aluno de Hogwarts que ajuda no hospital. Recebe quem chega, abre a ficha e cuida das visitas. Quando não há estagiário, isso cabe a quem estiver de plantão.
 
-**Art. 2º** Os curandeiros e os aprendizes usam vestes verde-limão, com o emblema do hospital: uma varinha e um osso cruzados.
+**Art. 2º** Os medbruxos, os curandeiros e os aprendizes usam vestes verde-limão, com o emblema do hospital: uma varinha e um osso cruzados.
 
-**Art. 3º** O aluno de Hogwarts pode ser voluntário nos dias livres, com autorização do seu Diretor de Casa. Ele leva poções, troca curativos e faz companhia aos doentes, mas não lança feitiços de cura.
+**Art. 3º** O estagiário trabalha nos dias livres, com autorização do seu Diretor de Casa. Ele leva poções, troca curativos e faz companhia aos doentes, mas não lança feitiços de cura.
 
 ## Capítulo II: Como alguém se torna curandeiro
 
@@ -48,11 +49,11 @@ Ele vale para quem trabalha no St. Mungus, para quem é tratado nele e para quem
 
 | Caso | Exemplos | Quem trata | Repouso |
 | --- | --- | --- | --- |
-| **Leve** | Corte, queimadura pequena, azaração, enjoo de poção | Aprendiz ou curandeiro | Volta para casa no mesmo dia |
-| **Médio** | Osso quebrado, veneno fraco, mordida de criatura, membro deixado para trás ao aparatar | Curandeiro | Passa ao menos uma noite no hospital e evita duelo e voo até sarar |
-| **Grave** | Maldição das trevas, veneno forte, ataque de lobisomem ou dragão, perda de muito sangue | Curandeiro-chefe ou curandeiro, com ajuda | Fica internado até a alta e pode levar uma marca para sempre |
+| **Leve** | Corte, queimadura pequena, azaração, enjoo de poção | Aprendiz, curandeiro ou medbruxo | Volta para casa no mesmo dia |
+| **Médio** | Osso quebrado, veneno fraco, mordida de criatura, membro deixado para trás ao aparatar | Curandeiro ou medbruxo | Passa ao menos uma noite no hospital e evita duelo e voo até sarar |
+| **Grave** | Maldição das trevas, veneno forte, ataque de lobisomem ou dragão, perda de muito sangue | Curandeiro-chefe, medbruxo ou curandeiro, com ajuda | Fica internado até a alta e pode levar uma marca para sempre |
 
-**Art. 11.** Se o ferido não puder ser levado ao hospital, um curandeiro vai até ele.
+**Art. 11.** Se o ferido não puder ser levado ao hospital, um medbruxo vai até ele. Se não houver medbruxo, vai um curandeiro.
 
 ## Capítulo V: O que a cura não alcança
 
