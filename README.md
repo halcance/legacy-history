@@ -34,6 +34,7 @@ Os textos oficiais não são alterados sem nova aprovação. O histórico do Git
 | [História da Magia, Livro VI](livros/livro-6-governo-leis-e-relacoes-internacionais.md) | 26/12/2026 |
 | [História da Magia, Livro VII](livros/livro-7-historia-politica-e-sociedade-magica.md) | 26/12/2026 |
 | [História da Magia, Livro VIII](livros/livro-8-o-mundo-bruxo-em-1890.md) | 26/12/2026 |
+| [Crônicas das Guerras Mágicas](livros/obra-5-cronicas-das-guerras-magicas.md) | 28/12/2026 |
 | [Leis avulsas](leis/leis-avulsas.md), de 1631 a 1890 | 26/12/2026 |
 | [Crimes e Penas](leis/crimes-e-penas.md), Decreto nº 4/1890 | 26/12/2026 |
 | [Código do Ministério da Magia de Atlanta](ministerio/codigo-do-ministerio.md) | 26/12/2026 |
