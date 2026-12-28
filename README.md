@@ -40,7 +40,7 @@ Os textos oficiais não são alterados sem nova aprovação. O histórico do Git
 | [Código do Ministério da Magia de Atlanta](ministerio/codigo-do-ministerio.md) | 26/12/2026 |
 | [Regimento de Hogwarts](hogwarts/regimento-de-hogwarts.md) | 26/12/2026 |
 | [Matéria de Feitiços](hogwarts/materia-de-feiticos.md), do 1º ao 7º ano | 28/12/2026 |
-| [Regimento do St. Mungus](st-mungus/regimento-do-st-mungus.md) | 26/12/2026 |
+| [Regimento do St. Mungus](st-mungus/regimento-do-st-mungus.md) | 26/12/2026, alterado em 28/12/2026 |
 
 ## Pastas
 
