@@ -26,13 +26,13 @@ As datas de c. 990, 1474, 1612, 1692, 1693, 1707 e 1752 vêm da obra original. A
 | Data | Acontecimento |
 | --- | --- |
 | c. 990 | Fundação de Hogwarts |
-| Século XII | Guerra dos Territórios Encantados |
+| 1141 a 1156 | Guerra dos Territórios Encantados |
 | 1214 a 1217 | Revolta das Forjas, dos duendes |
-| Século XIV | Guerras das Comunidades do Norte |
+| 1350 a 1361 | Guerras das Comunidades do Norte |
 | 1471 a 1473 | Revolta da Moeda, dos duendes |
 | 1474 | Abertura de Gringotes, em Atlanta |
 | 1612 | Revolta dos duendes, com cerco a Hogsmeade |
-| Meados do século XVII | Guerra das Duas Coroas Mágicas, antes da criação do Ministério |
+| 1645 a 1652 | Guerra das Duas Coroas Mágicas, antes da criação do Ministério |
 | 1692 | Estatuto Internacional de Sigilo em Magia entra em vigor |
 | 1693 | Fundação do MACUSA |
 | 1707 | Criação do Ministério da Magia, aqui com sede em Atlanta |
@@ -51,7 +51,7 @@ As datas de c. 990, 1474, 1612, 1692, 1693, 1707 e 1752 vêm da obra original. A
 | 1877 | Livro III |
 | 1879 | Livro IV |
 | Fev. 1881 | O Ministro Lionel Thornbury recebe um aviso sobre a Irmandade e o arquiva |
-| Abr. 1881 | Começa a Revolta das Fronteiras Mágicas, com o ataque a três postos de fronteira |
+| 28 abr. 1881 | Começa a Revolta das Fronteiras Mágicas, com o ataque aos postos de Caldbeck, Fernwick e Aldermoor |
 | 5 jul. 1881 | A Irmandade ataca Hogwarts: professores morrem e o castelo fica amaldiçoado |
 | 1881 a 1890 | Hogwarts fechada; Thornbury adia a reabertura para esconder provas |
 | 9 out. 1881 | Cerco de Dunmorrow: Thomas prende Vorlund, e a Revolta termina |
