@@ -39,6 +39,7 @@ Os textos oficiais não são alterados sem nova aprovação. O histórico do Git
 | [Crimes e Penas](leis/crimes-e-penas.md), Decreto nº 4/1890 | 26/12/2026 |
 | [Código do Ministério da Magia de Atlanta](ministerio/codigo-do-ministerio.md) | 26/12/2026 |
 | [Regimento de Hogwarts](hogwarts/regimento-de-hogwarts.md) | 26/12/2026 |
+| [Matéria de Feitiços](hogwarts/materia-de-feiticos.md), do 1º ao 7º ano | 28/12/2026 |
 | [Regimento do St. Mungus](st-mungus/regimento-do-st-mungus.md) | 26/12/2026 |
 
 ## Pastas
@@ -54,5 +55,5 @@ Cada pasta é criada quando o primeiro texto dela for aprovado.
 | `livros/` | Índices e livros de História da Magia, e obras complementares |
 | `leis/` | Leis e decretos |
 | `ministerio/` | Regras, cargos e funções |
-| `hogwarts/` | Regras e organização da escola |
+| `hogwarts/` | Regras, organização e matérias da escola |
 | `st-mungus/` | Regras e organização do hospital |
