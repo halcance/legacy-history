@@ -1,6 +1,6 @@
 # Decisões aprovadas
 
-Aprovadas em 26/12/2026.
+Aprovadas em 26/12/2026. Alteradas em 29/12/2026.
 
 ## Regras do universo
 
@@ -9,7 +9,7 @@ Aprovadas em 26/12/2026.
 - Nenhum jogador pode interpretar personagens de Harry Potter nem usar os nomes deles.
 - Figuras históricas, como os fundadores de Hogwarts, Merlin e Nicolas Flamel, podem ser citadas nos livros.
 - Ranrok e sua rebelião não existem neste universo.
-- Faris Spavin não existe neste universo como ministro. O antecessor de Thomas é um personagem original.
+- Faris Spavin não existe neste universo como ministro. O Ministro que cai em 1889, Lionel Thornbury, é um personagem original.
 
 ## Mundo
 
@@ -22,10 +22,11 @@ Aprovadas em 26/12/2026.
 ## Hogwarts de 1881 a 1890
 
 - Há um confronto só, a Revolta das Fronteiras Mágicas, em 1881. Ela atinge Hogwarts, mata professores e deixa o castelo amaldiçoado.
-- Hogwarts fica fechada de 1881 a 1890. O ministro anterior adia a reabertura para esconder provas. Em 1889 ele cai, e os cúmplices são presos.
-- Thomas reabre a escola em 1890, só para maiores de idade. Todos os alunos começam com 18 anos.
+- Hogwarts fica fechada de 1881 a 1890. O Ministro Lionel Thornbury adia a reabertura para esconder provas. Em 1889 ele cai, e os cúmplices são presos.
+- O governo eleito em novembro de 1889 reabre a escola em 1890, só para maiores de idade. Todos os alunos começam com 18 anos.
 - Várias pessoas se oferecem para ajudar Hogwarts por amor à escola, e a direção as contrata. Não há decreto do Ministério.
-- Thomas insiste em dar aula, e a direção permite com relutância. Ele vai por amor a Hogwarts e por interesse político. Não há prazo para ele sair.
+- Thomas nunca foi Ministro. Entra no Wizengamot em junho de 1889, deixa a cadeira em 31 de agosto de 1890 e assume a direção de Hogwarts na reabertura. Também dá aula de História da Magia.
+- Os professores que sobreviveram a 1881 oferecem a direção a Thomas com relutância. Ele aceita por amor a Hogwarts e por interesse político. Não há prazo para ele sair.
 - O professor Binns não existe neste universo.
 
 ## Personagens

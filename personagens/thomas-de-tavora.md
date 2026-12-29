@@ -1,8 +1,8 @@
 # Thomas Caliel Teodoro de Távora: a história
 
-Aprovado em 26/12/2026.
+Aprovado em 26/12/2026. Alterado em 29/12/2026.
 
-Thomas é o Ministro da Magia de Atlanta em 1890 e também o professor de História da Magia de Hogwarts.
+Thomas é o diretor de Hogwarts a partir da reabertura, em 1º de setembro de 1890, e também o professor de História da Magia. Antes disso, foi membro do Wizengamot, a suprema corte dos bruxos.
 
 ## Ficha
 
@@ -14,9 +14,9 @@ Thomas é o Ministro da Magia de Atlanta em 1890 e também o professor de Histó
 | Sangue | Puro |
 | Casa em Hogwarts | Sonserina (1859 a 1866) |
 | Patrono | Testrálio |
-| Cargo | Ministro da Magia de Atlanta, desde 1º de janeiro de 1890 |
-| Em Hogwarts | Professor de História da Magia, desde a reabertura em 1890 |
-| Carreira anterior | Auror (1871 a 1881) e chefe do Departamento de Execução das Leis da Magia (1882 a 1889) |
+| Cargo | Diretor de Hogwarts, desde 1º de setembro de 1890 |
+| Matéria | Professor de História da Magia, desde a reabertura |
+| Carreira anterior | Auror (1871 a 1881), chefe do Departamento de Execução das Leis da Magia (1882 a 1889) e membro do Wizengamot (junho de 1889 a 31 de agosto de 1890) |
 | Honraria | Ordem de Merlin, Primeira Classe (1881) |
 | Obra | *História da Magia*, oito volumes (1872 a 1890) |
 
@@ -92,33 +92,41 @@ Enquanto isso, Hogwarts continuava fechada. A cada verão, chegava à mesa de Th
 
 Os três últimos volumes de *História da Magia* saíram nesse período, o último em 1888.
 
-## VII. O Ministro (1889 e 1890)
+## VII. A cadeira no Wizengamot (1889)
 
 No começo de 1889, a reorganização dos arquivos trouxe à luz um aviso de fevereiro de 1881, dois meses antes dos primeiros ataques. Ele descrevia o plano da Irmandade, citava Crowhurst e dizia que Hogwarts seria atacada. Na margem, Thornbury havia escrito: “Arquive-se.”
 
 Thomas voltou aos sete relatórios e, pela primeira vez, duvidou deles. Foi ao castelo com quebra-feitiços da sua confiança. A maldição era real, mas podia ter sido desfeita em poucos meses. No escritório de Harrowgate, intacto havia oito anos, estavam as cartas da Irmandade. Provavam que o professor abrira os portões, que tinha fugido vivo e que o Ministro sabia de tudo. Thornbury mantivera a escola fechada para que ninguém entrasse naquela sala.
 
-Thomas levou as provas ao Wizengamot, com a lista dos relatórios que ele mesmo assinara. Thornbury renunciou em junho. Nos meses seguintes foram presos os cúmplices: funcionários do Ministério, curandeiros do St. Mungus que atestavam mortes e ferimentos inventados no castelo e professores que sabiam a verdade sobre Harrowgate e se calaram.
+Thomas levou as provas ao Wizengamot, com a lista dos relatórios que ele mesmo assinara. Thornbury renunciou em junho, e um conselho interino do tribunal assumiu o governo. Faltava ali quem conhecesse o Ministério por dentro. Thomas deixou a chefia do Departamento e recebeu uma cadeira na suprema corte.
 
-Quando Thomas se candidatou à vaga, os adversários disseram que ele tinha derrubado um Ministro para ficar com o lugar. Ele respondeu com datas e documentos, e venceu a eleição de novembro.
+Ao vestir as vestes cor de ameixa, disse uma frase que hoje os aliados citam com orgulho e os críticos, com ironia: “O poder de governar não está apenas na capacidade de ordenar, mas na responsabilidade de estabelecer as leis pelas quais todos, inclusive aqueles que governam, devem responder.”
 
-Tomou posse em 1º de janeiro de 1890, com uma frase que hoje os aliados citam com orgulho e os críticos, com ironia: “O poder de governar não está apenas na capacidade de ordenar, mas na responsabilidade de estabelecer as leis pelas quais todos, inclusive aqueles que governam, devem responder.”
+Até dezembro, o conselho conduziu as prisões: funcionários do Ministério, curandeiros do St. Mungus que atestavam mortes e ferimentos inventados no castelo e professores que sabiam a verdade sobre Harrowgate e se calaram.
+
+Quando a eleição foi marcada, muita gente pediu a Thomas que se candidatasse. Os adversários já diziam que ele tinha derrubado um Ministro para ficar com o lugar. Ele recusou. Quem abre uma vaga daquele modo, respondeu, não deve ocupá-la. Em novembro, o mundo bruxo elegeu um novo governo.
 
 ## VIII. De volta a Hogwarts (1890)
 
-O primeiro ato de Thomas como Ministro foi mandar reabrir Hogwarts. Os quebra-feitiços trabalharam até o verão. Restos da maldição ainda apareciam em corredores isolados, e por isso a reabertura só admitiu maiores de idade. Os novos alunos entrariam no primeiro ano com 18 anos, com sete de atraso.
+O novo governo tomou posse em 1º de janeiro de 1890, e o seu primeiro ato foi mandar reabrir Hogwarts. Os quebra-feitiços trabalharam até o verão. Restos da maldição ainda apareciam em corredores isolados, e por isso a reabertura só admitiu maiores de idade. Os novos alunos entrariam no primeiro ano com 18 anos, com sete de atraso.
 
-Faltava quem ensinasse. Parte dos professores morrera em 1881, e parte estava presa desde 1889. Quando a notícia correu, várias pessoas se ofereceram para ajudar: antigos alunos, estudiosos, curandeiros, funcionários do Ministério. Muitas não pediam nada em troca, porque amavam a escola. A direção ouviu cada uma e contratou quem podia ensinar ou cuidar do castelo.
+Faltava quem ensinasse. Parte dos professores morrera em 1881, e parte estava presa desde 1889. Os poucos que tinham sobrevivido à noite do ataque, e não deviam nada à justiça, voltaram para cuidar do que restava. Nenhum deles queria a direção.
 
-Em agosto, Thomas foi até lá e pediu a cadeira de História da Magia.
+Em abril, Thomas foi até lá e pediu a cadeira de História da Magia.
 
-A direção recusou. Devia a ele a reabertura, mas não esquecia que o Ministério mantivera a escola fechada por nove anos, nem de quem era a assinatura nos relatórios. Um Ministro em sala de aula parecia mais uma forma de vigiar a escola. Thomas voltou na semana seguinte, e depois mais uma vez.
+Eles recusaram. Deviam a ele a verdade, mas não esqueciam que o Ministério mantivera a escola fechada por nove anos, nem de quem era a assinatura nos relatórios. Thomas voltou na semana seguinte, e ouviu a mesma resposta. Na terceira visita, levou a lista dos sete relatórios e a deixou sobre a mesa. Disse que não tinha ido pedir que a esquecessem.
 
-Por fim, a direção cedeu, com relutância e com uma condição. Dentro do castelo, ele seria um professor como os outros e responderia a ela. Thomas, que passara a vida exigindo que os poderosos obedecessem a regras, não tinha como recusar aquela.
+A resposta demorou alguns dias e não foi a que ele esperava. Um professor dá a sua aula e vai embora, escreveram. Quem deve à escola inteira responde por ela inteira. Ofereciam-lhe a direção, com relutância e com uma condição: ele deixaria o Wizengamot antes que os portões se abrissem. Hogwarts não teria mais um diretor com um pé no governo.
 
-Disse a todos que voltava por amor a Hogwarts, e era verdade. Também era verdade que um Ministro ganhava muito ao estar perto da escola: via de dentro o que o governo só conhecia por relatórios, e era visto ao lado da reabertura. Quem o conhece sabe de um terceiro motivo. Ele acredita que deve sete anos àqueles alunos.
+Thomas pediu para continuar com a cadeira de História da Magia. Eles deixaram.
 
-Em 1º de setembro de 1890, os alunos atravessaram o lago de barco, como todo primeiro ano. Thomas subiu ao castelo de carruagem, com os outros professores. Os que tinham sobrevivido à noite de 1881 agora também viam os testrálios, e nenhum deles falou disso. Thomas passou a mão no pescoço do animal, como fazia aos doze anos, e entrou.
+Quando a notícia da reabertura correu, várias pessoas se ofereceram para ajudar: antigos alunos, estudiosos, curandeiros, funcionários do Ministério. Muitas não pediam nada em troca, porque amavam a escola. Thomas ouviu cada uma, ao lado dos professores antigos, e contratou quem podia ensinar ou cuidar do castelo.
+
+Disse a todos que voltava por amor a Hogwarts, e era verdade. Também era verdade que ele conhecia o peso do cargo: por aquelas salas passariam os futuros funcionários, juízes e Ministros do país. Quem o conhece sabe de um terceiro motivo. Ele acredita que deve sete anos àqueles alunos.
+
+Em 31 de agosto, os membros do Wizengamot deixaram as cadeiras, porque quem governou em 1889 não deve julgar. Thomas entregou as vestes com os outros e cumpriu a condição na última noite do prazo.
+
+Em 1º de setembro de 1890, os alunos atravessaram o lago de barco, como todo primeiro ano. Thomas subiu ao castelo de carruagem, com os professores. Os que tinham sobrevivido à noite de 1881 agora também viam os testrálios, e nenhum deles falou disso. O novo diretor passou a mão no pescoço do animal, como fazia aos doze anos, e entrou.
 
 Na primeira aula, antes de dizer o próprio nome, escreveu no quadro: “Primeiro, o que aconteceu.”
 
@@ -129,7 +137,7 @@ Na primeira aula, antes de dizer o próprio nome, escreveu no quadro: “Primeir
 - **Convicção:** a autoridade vem da lei, não do sangue nem do cargo.
 - **Ambição:** quer deixar instituições que durem mais do que ele.
 - **Defeito:** controla demais. Quando acredita que a ordem está em risco, fica inflexível e centraliza tudo em si.
-- **Contradição:** defende limites para o poder, mas insistiu até entrar, ainda Ministro, em uma escola que não o queria.
+- **Contradição:** defende limites para o poder, mas dirige uma escola em que a última palavra é a dele.
 
 ## Pessoas da história
 
@@ -142,7 +150,7 @@ Estas pessoas existem só como contexto histórico. Quem vive a história em 189
 | Edith Ashcombe | Mãe, de família bruxa de Atlanta | Em aberto |
 | Casimir Vorlund | Líder da Irmandade e assassino de Teodoro | Preso em Azkaban |
 | Mortimer Crowhurst | Ex-chefe do Departamento de Execução das Leis da Magia | Preso em Azkaban |
-| Lionel Thornbury | Ministro anterior | Renunciou em 1889 |
+| Lionel Thornbury | Ministro da Magia de 1876 a 1889 | Renunciou em 1889 |
 | Edgar Harrowgate | Ex-professor de Defesa contra as Artes das Trevas | Foragido |
 
 ## Ganchos para o RP
@@ -153,6 +161,6 @@ Estas pessoas existem só como contexto histórico. Quem vive a história em 189
 - **As cadeiras vazias:** Hogwarts, o Ministério e o St. Mungus perderam gente nas mortes de 1881 e nas prisões de 1889. Cada personagem novo ocupa o lugar de alguém que morreu ou foi preso.
 - **Quem restou:** Vorlund está em Azkaban desde 1881. Ninguém sabe quem escondeu Harrowgate depois disso, nem quem lidera o que sobrou da Irmandade.
 - **As sete assinaturas:** Thomas aceitou sete relatórios falsos porque estavam em ordem. Qualquer aluno pode cobrar dele os anos que perdeu.
-- **Escola contra Ministério:** a direção aceitou Thomas com relutância. Professores e alunos podem vigiar se ele cumpre a condição e cobrar dele a frase da posse.
+- **Um pé no governo:** os professores antigos aceitaram Thomas com relutância. Ele deixou a cadeira no Wizengamot, mas não deixou os amigos que fez lá. Professores e alunos podem vigiar se ele cumpre a condição e cobrar dele a frase de 1889.
 - **O Auror suspenso:** quem era, e o que pensa de Thomas hoje?
-- **Os rivais políticos:** aliados de Thornbury ainda dizem que a renúncia foi um golpe.
+- **Os rivais políticos:** aliados de Thornbury ainda dizem que a renúncia foi um golpe e que a cadeira na corte foi o pagamento.

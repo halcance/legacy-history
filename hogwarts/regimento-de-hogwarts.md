@@ -1,6 +1,6 @@
 # Regimento da Escola de Magia e Bruxaria de Hogwarts
 
-Aprovado em 26/12/2026.
+Aprovado em 26/12/2026. Artigo 47 alterado em 29/12/2026.
 
 **Direção de Hogwarts**
 
@@ -149,6 +149,6 @@ O Regimento vale para todos os que estudam, ensinam, trabalham ou dormem em Hogw
 
 **Art. 46.** O aluno suspenso deixa as aulas e os jogos pelo tempo marcado. O expulso deixa o castelo e não volta sem permissão da direção.
 
-**Art. 47.** O castigo da escola não substitui a lei. Se houver um crime médio ou grave, como os define o Decreto nº 4/1890, a direção avisa o Ministério no mesmo dia.
+**Art. 47.** O castigo da escola não substitui a lei. Se houver um crime médio ou grave, como os definem as leis do Ministério, a direção avisa o Ministério no mesmo dia.
 
 *A Direção de Hogwarts*

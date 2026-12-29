@@ -1,6 +1,6 @@
 # Cronologia oficial de Atlanta Legacy
 
-Aprovado em 26/12/2026.
+Aprovado em 26/12/2026. Alterado em 29/12/2026.
 
 O RP começa em 1º de setembro de 1890. Livros, leis e documentos do servidor devem seguir as datas abaixo.
 
@@ -15,7 +15,7 @@ O RP começa em 1º de setembro de 1890. Livros, leis e documentos do servidor d
 - Todos os alunos começam com 18 anos, no primeiro ano. A reabertura só admite maiores de idade, por segurança.
 - Em 1890, todos os personagens ativos são originais e pertencem aos jogadores, inclusive a direção e os professores de Hogwarts. Os nomes citados na história servem só de contexto.
 - Várias pessoas se ofereceram para ajudar Hogwarts por amor à escola, e a direção as contratou. Não houve decreto do Ministério.
-- Thomas dá aula por amor a Hogwarts e por interesse político. Não há prazo definido para ele sair.
+- Thomas nunca foi Ministro. É ex-membro do Wizengamot e diretor de Hogwarts a partir da reabertura. Também dá aula de História da Magia. Está na escola por amor a ela e por interesse político. Não há prazo definido para ele sair.
 - Não há personagens aurores até a primeira turma se formar. Exceções recebem orientação própria.
 - Quem estudava em Hogwarts em 1881 terminou os estudos no exterior ou com tutores e não volta ao primeiro ano.
 
@@ -62,16 +62,16 @@ As datas de c. 990, 1474, 1612, 1692, 1693, 1707 e 1752 vêm da obra original. A
 | 1885 | Livro VI |
 | 1888 | Livro VII |
 | Início de 1889 | Thomas encontra o aviso de 1881 e as cartas no castelo; a verdade sobre Harrowgate vem à tona |
-| Jun. 1889 | Thornbury renuncia; os cúmplices são presos nos meses seguintes |
-| Nov. 1889 | Thomas é eleito Ministro |
-| 1º jan. 1890 | Thomas toma posse e manda reabrir Hogwarts |
+| Jun. 1889 | Thornbury renuncia, e um conselho interino do Wizengamot assume; Thomas deixa o Departamento e recebe uma cadeira na corte; os cúmplices são presos nos meses seguintes |
+| Nov. 1889 | Um novo governo é eleito; Thomas recusa a candidatura |
+| 1º jan. 1890 | O novo governo toma posse e manda reabrir Hogwarts |
 | Jan. a ago. 1890 | Quebra-feitiços limpam o castelo; voluntários se oferecem para ajudar a escola |
-| Ago. 1890 | A direção aceita Thomas como professor, com relutância |
+| Abr. 1890 | Os professores que sobreviveram a 1881 oferecem a direção a Thomas, com relutância |
 | Ago. 1890 | Livro VIII |
-| 31 ago. 1890 | Os membros do Wizengamot deixam as cadeiras, porque quem governou em 1889 não deve julgar; a corte fica vazia |
-| 1º set. 1890 | Hogwarts reabre com alunos de 18 anos; início do RP |
+| 31 ago. 1890 | Os membros do Wizengamot deixam as cadeiras, Thomas entre eles, porque quem governou em 1889 não deve julgar; a corte fica vazia |
+| 1º set. 1890 | Hogwarts reabre com alunos de 18 anos, e Thomas assume a direção; início do RP |
 
-## Ministros antes de Thomas
+## Ministros até 1889
 
 | Período | Ministro | Lembrado por |
 | --- | --- | --- |

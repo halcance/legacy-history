@@ -1,6 +1,6 @@
 # A volta de Hogwarts
 
-Aprovado em 26/12/2026.
+Aprovado em 26/12/2026. Alterado em 29/12/2026.
 
 É 1º de setembro de 1890. Depois de nove anos fechada, Hogwarts abre as portas, e o seu personagem está entre os que vão entrar. Esta é a história que todos no mundo bruxo conhecem.
 
@@ -40,13 +40,13 @@ No começo de 1889, um aviso esquecido apareceu nos arquivos do Ministério. Tin
 
 Havia mais. A maldição podia ter sido desfeita em poucos meses. O Ministro manteve a escola fechada para esconder as provas que estavam lá dentro. Elas mostravam quem abrira os portões: Edgar Harrowgate, professor de Defesa Contra as Artes das Trevas, homenageado como herói e dado como morto por oito anos. Ele estava vivo, e está foragido até hoje.
 
-Thornbury renunciou em junho. Funcionários do Ministério, curandeiros do St. Mungus e professores foram presos como cúmplices. Em novembro, o mundo bruxo elegeu um novo Ministro, Thomas de Távora.
+Thornbury renunciou em junho. Funcionários do Ministério, curandeiros do St. Mungus e professores foram presos como cúmplices. Em novembro, o mundo bruxo elegeu um novo governo.
 
 ## A volta de Hogwarts (1890)
 
-O primeiro ato do novo Ministro foi mandar reabrir a escola. Enquanto os quebra-feitiços limpavam o castelo, a direção procurava quem pudesse ensinar. Muitos professores tinham morrido, e outros estavam presos.
+O primeiro ato do novo governo foi mandar reabrir a escola. Enquanto os quebra-feitiços limpavam o castelo, a direção procurava quem pudesse ensinar. Muitos professores tinham morrido, e outros estavam presos.
 
-Então as pessoas começaram a aparecer. Antigos alunos, estudiosos, curandeiros e funcionários do Ministério se ofereceram para ajudar, por amor à escola. A direção contratou os que podiam ensinar ou cuidar do castelo.
+Então as pessoas começaram a aparecer. Antigos alunos, estudiosos, curandeiros e funcionários do Ministério se ofereceram para ajudar, por amor à escola. A direção contratou os que podiam ensinar ou cuidar do castelo. O novo diretor é Thomas de Távora, que deixou a suprema corte dos bruxos para assumir a escola.
 
 Restos da maldição ainda aparecem em corredores isolados. Por segurança, só entram maiores de idade. As cartas voltaram a ser enviadas, e chegaram com sete anos de atraso a quem hoje tem 18.
 
