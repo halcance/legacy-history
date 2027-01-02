@@ -16,11 +16,11 @@ O Regimento vale para todos os que estudam, ensinam, trabalham ou dormem em Hogw
 
 **Art. 1º** Os cargos de Hogwarts, do maior para o menor, são:
 
-1. **Diretor:** governa a escola. Contrata e demite, nomeia o vice-diretor e os Diretores de Casa, abre e encerra o ano letivo. Só ele expulsa.
-2. **Vice-diretor:** cuida do dia a dia, das cartas de admissão e dos horários, e pode suspender. Na ausência do diretor, governa em seu lugar, mas não expulsa nem demite.
-3. **Diretor de Casa:** professor responsável por uma das quatro casas. Aconselha os seus alunos, escolhe e dispensa os monitores, autoriza saídas e é ouvido quando um aluno seu pode ser suspenso ou expulso.
-4. **Professor:** ensina, avalia os alunos da sua matéria, dá e tira pontos e aplica detenções.
-5. **Funcionário do castelo:** o curandeiro cuida da ala hospitalar; o bibliotecário, dos livros; o guarda-caça, dos terrenos e da orla da floresta; o zelador, dos corredores e das chaves. Todos podem parar um aluno e levá-lo a um professor.
+1. **Diretor:** governa a escola e define o que se ensina. Contrata e demite, nomeia o vice-diretor e os Diretores de Casa, abre e encerra o ano letivo. Só ele suspende e expulsa, e pode anular ou trocar qualquer castigo.
+2. **Vice-diretor:** cuida do dia a dia, das cartas de admissão e dos horários, e acompanha o trabalho dos professores. Pode pedir ao diretor que suspenda ou expulse um aluno. Quando o diretor se ausenta, adoece ou é afastado, assume a escola com todos os poderes do cargo.
+3. **Diretor de Casa:** professor responsável por uma das quatro casas. Aconselha os seus alunos, orienta a escolha da carreira a partir do quinto ano, escolhe e dispensa os monitores e autoriza saídas. Pode pedir a suspensão ou a expulsão de um aluno e é ouvido quando o caso é da sua casa.
+4. **Professor:** ensina, avalia os alunos da sua matéria, dá e tira pontos e aplica detenções. Pode fazer ronda nos corredores à noite.
+5. **Funcionário do castelo:** o curandeiro cuida da ala hospitalar e pode impedir qualquer pessoa, até o diretor, de perturbar um doente; o bibliotecário cuida dos livros; o guarda-caça, dos terrenos, dos animais e da orla da floresta; o zelador, dos corredores e das chaves, e faz ronda. Todos podem parar um aluno e levá-lo a um professor, mas não o castigam.
 6. **Monitor:** aluno que ajuda a manter a ordem na sua casa e nas rondas da noite. Leva a um professor o que não pode resolver.
 
 Neste Regimento, a direção é o diretor e o vice-diretor. O que cabe só ao diretor está dito em cada artigo.
@@ -121,7 +121,7 @@ Neste Regimento, a direção é o diretor e o vice-diretor. O que cabe só ao di
 | Diretor de Casa | Até 50 por mérito | Até 50 por falta |
 | Direção | Sem limite | Sem limite |
 
-**Art. 36.** O monitor não tira pontos de outro monitor e anota cada perda no mesmo dia, com o motivo. Quem achar um castigo injusto pode reclamar. O Diretor de Casa revê o que fez um monitor; o vice-diretor, o que fez um professor ou um Diretor de Casa. O castigo vale enquanto a queixa é examinada.
+**Art. 36.** O monitor não tira pontos de outro monitor e anota cada perda no mesmo dia, com o motivo. Quem achar um castigo injusto pode reclamar. O Diretor de Casa revê o que fez um monitor; o vice-diretor, o que fez um professor ou um Diretor de Casa. O diretor pode rever qualquer caso, e a decisão dele é a última. O castigo vale enquanto a queixa é examinada.
 
 **Art. 37.** No fim do ano, a casa com mais pontos ganha a Taça das Casas.
 
@@ -137,7 +137,7 @@ Neste Regimento, a direção é o diretor e o vice-diretor. O que cabe só ao di
 | --- | --- | --- | --- |
 | **Leve** | Atraso, falta sem motivo, uniforme incompleto, barulho, desrespeito | Advertência ou perda de até 10 pontos | Professor; o monitor, até 5 pontos |
 | **Média** | Sair depois das dez, entrar na floresta, colar em exame, enfeitiçar um colega sem ferir, duelar sem professor, trazer objeto proibido | Perda de até 50 pontos e detenção | Professor ou Diretor de Casa |
-| **Grave** | Entrar em corredor amaldiçoado, ferir alguém, roubar, praticar as Artes das Trevas, abrir os portões à noite | Suspensão ou expulsão, com perda de pontos | A direção suspende; só o diretor expulsa |
+| **Grave** | Entrar em corredor amaldiçoado, ferir alguém, roubar, praticar as Artes das Trevas, abrir os portões à noite | Suspensão ou expulsão, com perda de pontos | O diretor |
 
 **Art. 41.** A detenção é um trabalho útil, feito sem magia e acompanhado por alguém da escola: limpar troféus, copiar textos, cuidar das estufas ou ajudar a ala hospitalar. O Diretor de Casa também pode proibir passeios e tirar o aluno do time por um tempo.
 
