@@ -1,6 +1,6 @@
 # História da Magia, Livro VIII: O Mundo Bruxo em 1890
 
-Aprovado em 26/12/2026.
+Aprovado em 26/12/2026. Alterado em 29/12/2026.
 
 Thomas Caliel Teodoro de Távora
 
@@ -34,7 +34,7 @@ Eu poderia ter corrigido os volumes antigos e mandado imprimir de novo. Preferi 
 
 ### Um aviso sobre o autor
 
-Não sou um observador distante. Investiguei a Revolta em 1881. Levei ao Wizengamot as provas de 1889. O Ministro que caiu foi substituído por mim, depois de uma eleição. Mandei reabrir a escola e vou dar aula nela.
+Não sou um observador distante. Investiguei a Revolta em 1881. Levei ao Wizengamot as provas de 1889. O Ministro caiu, e recebi uma cadeira no tribunal que governou no lugar dele. No fim deste mês, deixo essa cadeira. Em setembro, assumo a direção da escola de que este livro trata.
 
 É difícil imaginar alguém com mais interesse em contar bem esta história. Em outros volumes, ensinei o leitor a perguntar quem escreveu um documento, para quem e o que ganhava com isso. Peço que faça as três perguntas agora. Acrescente uma quarta: o que ele deixou de fora?
 
@@ -198,7 +198,7 @@ Havia alguém. Sabia.
 
 ### Os que discordam
 
-Há quem afirme que a renúncia foi um golpe e que o processo serviu para abrir caminho ao governo atual. O leitor já sabe que governo é esse e quem escreve estas linhas. As atas do Wizengamot são a melhor resposta que posso oferecer. Leia-as, e não apenas a mim.
+Há quem afirme que a renúncia foi um golpe e que a minha cadeira no Wizengamot foi o pagamento. O leitor já sabe quem escreve estas linhas. As atas do Wizengamot são a melhor resposta que posso oferecer. Leia-as, e não apenas a mim.
 
 **Para discutir**
 
@@ -207,11 +207,11 @@ Há quem afirme que a renúncia foi um golpe e que o processo serviu para abrir 
 
 ## Capítulo 7: A Eleição de 1889
 
-Este é o capítulo que eu não deveria escrever. Como o livro ficaria com um buraco no lugar dele, serei breve.
+Participei do governo que organizou esta eleição e quase participei dela. O leitor tem dois motivos para conferir o que digo. Serei breve.
 
 ### O conselho interino
 
-De junho a dezembro, o governo coube a um conselho formado por membros do Wizengamot. Conduziu as prisões e organizou a eleição. Fez poucos discursos. Foi, em minha opinião, o governo mais discreto do século, depois do de Tobias Renwick.
+De junho a dezembro, o governo coube a um conselho formado por membros do Wizengamot. Eu era um deles. O conselho conduziu as prisões e organizou a eleição. Fez poucos discursos. Foi, em minha opinião, que é suspeita, o governo mais discreto do século, depois do de Tobias Renwick.
 
 ### A campanha
 
@@ -221,19 +221,21 @@ Discutiram-se três assuntos:
 - **O Ministério.** Uns queriam trocar as pessoas. Outros, as regras.
 - **A Revolta.** Oito anos depois, ainda havia quem achasse que os outros povos deviam uma explicação.
 
-### O que disseram de mim
+### O candidato que não houve
 
-Disseram que eu tinha derrubado um Ministro para ficar com o lugar dele. Que era um policial, e não um político. Que era estrangeiro. Que era frio. Reproduzo as quatro acusações porque foram as mais repetidas. A terceira é verdadeira, se trinta e três anos em Atlanta não contam. A quarta eu soube por amigos.
+Pediram-me que concorresse. Antes que eu respondesse, disseram que eu tinha derrubado um Ministro para ficar com o lugar dele. Que era um policial, e não um político. Que era estrangeiro. Que era frio. A terceira acusação é verdadeira, se trinta e três anos em Atlanta não contam. A quarta eu soube por amigos.
+
+Recusei por causa da primeira. Era falsa, e a melhor maneira de prová-lo era não me candidatar. No Livro VI, contei que me perguntavam se eu gostaria de ser Ministro e que respondia que gosto de dormir. A resposta continua a mesma.
 
 ### O resultado
 
-A eleição foi em novembro de 1889, e venci. Tomei posse em 1º de janeiro de 1890. No mesmo dia, mandei reabrir Hogwarts.
+A eleição foi em novembro de 1889. O novo governo tomou posse em 1º de janeiro de 1890 e, no mesmo dia, mandou reabrir Hogwarts.
 
-Não avaliarei o governo que começou ali. Tenho sobre ele a opinião de quem está dentro, e já escrevi que quem está dentro vê mal a fachada.
+Não avaliarei o governo que começou ali. Tem oito meses de vida, e vou depender dele para consertar telhados. São duas boas razões para que outro escreva esse capítulo.
 
 **Para discutir**
 
-1. Um candidato pode narrar com justiça a própria eleição?
+1. Quem recusou um cargo pode narrar com justiça a eleição que o preencheu?
 2. Encontre, neste capítulo, uma frase em que o autor se defende sem dizer que está se defendendo.
 
 # Parte 2: 1890
@@ -279,14 +281,16 @@ Muitos não pediram nada em troca. Não houve decreto nem convocação. A direç
 
 ### Um caso particular
 
-Entre os que se ofereceram estava um Ministro da Magia. A direção não queria um Ministro em sala de aula, e com razão. O Ministério tinha mantido a escola fechada por nove anos. Recusou o pedido. O candidato insistiu mais do que a boa educação recomenda, e ela acabou por aceitar, com a condição de que, dentro do castelo, ele fosse um professor como os outros e respondesse a ela.
+Entre os que se ofereceram estava um membro do Wizengamot. Queria a cadeira de História da Magia. Os professores que tinham sobrevivido a 1881 não o queriam ali, e com razão. O governo tinha mantido a escola fechada por nove anos, e ele trabalhara para esse governo. Recusaram o pedido. O candidato insistiu mais do que a boa educação recomenda.
+
+Acabaram por lhe oferecer mais do que ele pedia, e com mais peso: a direção. Puseram uma condição. Ele deixaria o Wizengamot antes que os portões se abrissem, para que Hogwarts não tivesse um diretor com um pé no governo.
 
 A condição é justa. Registro-a aqui, impressa, para que qualquer aluno possa me mostrar esta página.
 
 **Para discutir**
 
 1. Por que alguém trabalharia sem pedir nada em troca?
-2. Você teria aceitado o Ministro como professor? Com que condições?
+2. Você teria oferecido a direção a esse candidato? Com que condições?
 
 ## Capítulo 10: O Mundo Bruxo em 1890
 
@@ -300,7 +304,7 @@ Os trouxas acendem lampiões a gás e, em algumas ruas, lâmpadas elétricas. Fa
 
 | Assunto | Em agosto de 1890 |
 | --- | --- |
-| O governo | Um Ministro novo, cadeiras vazias em vários departamentos e muita desconfiança |
+| O governo | Eleito há menos de um ano, com cadeiras vazias em vários departamentos e muita desconfiança |
 | O hospital | O St. Mungus atende com menos gente do que precisa, depois das prisões de 1889 |
 | A escola | Reabre em 1º de setembro, para maiores de idade |
 | As famílias | Antigas casas divididas entre os que apoiavam Thornbury e os que nunca o perdoarão |

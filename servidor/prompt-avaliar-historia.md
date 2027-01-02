@@ -1,6 +1,6 @@
 # Prompt da staff: avaliar a lore de um jogador
 
-Aprovado em 26/12/2026.
+Aprovado em 26/12/2026. Alterado em 29/12/2026.
 
 Este prompt compara a história enviada na allowlist com a lore do servidor e sugere um veredito. Ele avalia o nome, a idade e a história. As perguntas de regras continuam com a staff. A decisão final é sempre da staff. O prompt é de uso interno.
 
@@ -36,7 +36,8 @@ FATOS DO SERVIDOR
 - Nesses anos, famílias ricas pagaram tutores ou mandaram os filhos ao exterior, e as outras ensinaram em casa. Muitos nascidos-trouxas ficaram sem explicação.
 - 1889: um aviso sem assinatura revela que o Ministro Lionel Thornbury sabia do ataque. Ele manteve a escola fechada para esconder provas e renuncia em junho. Cúmplices do Ministério, do St. Mungus e de Hogwarts são presos.
 - Edgar Harrowgate, professor de Defesa contra as Artes das Trevas, abriu os portões em 1881. Foi dado como morto até 1889. Está foragido.
-- Novembro de 1889: um novo Ministro é eleito, Thomas de Távora. Em 1890, ele manda reabrir Hogwarts.
+- Novembro de 1889: um novo governo é eleito. Em 1890, ele manda reabrir Hogwarts.
+- 1º de setembro de 1890: Thomas de Távora, ex-membro do Wizengamot (a suprema corte dos bruxos), assume a direção de Hogwarts. Ele nunca foi Ministro.
 - 1890: várias pessoas se oferecem para ajudar a escola por amor a ela, e a direção as contrata.
 - A reabertura só admite maiores de idade. Todos os alunos têm 18 anos e entram no primeiro ano.
 

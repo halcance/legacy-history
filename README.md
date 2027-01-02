@@ -20,12 +20,12 @@ Os textos oficiais não são alterados sem nova aprovação. O histórico do Git
 
 | Documento | Aprovado em |
 |---|---|
-| [Decisões aprovadas](decisoes/decisoes-aprovadas.md) | 26/12/2026 |
-| [Cronologia oficial](cronologia/cronologia-oficial.md) | 26/12/2026 |
-| [História de Thomas de Távora](personagens/thomas-de-tavora.md) | 26/12/2026 |
-| [Lore do servidor](servidor/lore-do-servidor.md) | 26/12/2026 |
-| [Prompt da staff para avaliar histórias](servidor/prompt-avaliar-historia.md) | 26/12/2026 |
-| [Índices de História da Magia](livros/indices.md) | 26/12/2026 |
+| [Decisões aprovadas](decisoes/decisoes-aprovadas.md) | 26/12/2026, alterado em 29/12/2026 |
+| [Cronologia oficial](cronologia/cronologia-oficial.md) | 26/12/2026, alterado em 29/12/2026 |
+| [História de Thomas de Távora](personagens/thomas-de-tavora.md) | 26/12/2026, alterado em 29/12/2026 |
+| [Lore do servidor](servidor/lore-do-servidor.md) | 26/12/2026, alterado em 29/12/2026 |
+| [Prompt da staff para avaliar histórias](servidor/prompt-avaliar-historia.md) | 26/12/2026, alterado em 29/12/2026 |
+| [Índices de História da Magia](livros/indices.md) | 26/12/2026, alterado em 29/12/2026 |
 | [História da Magia, Livro I](livros/livro-1-introducao-ao-mundo-bruxo.md) | 26/12/2026 |
 | [História da Magia, Livro II](livros/livro-2-civilizacoes-e-povos-da-antiguidade-magica.md) | 26/12/2026 |
 | [História da Magia, Livro III](livros/livro-3-a-idade-media-e-a-fundacao-de-hogwarts.md) | 26/12/2026 |
@@ -33,14 +33,11 @@ Os textos oficiais não são alterados sem nova aprovação. O histórico do Git
 | [História da Magia, Livro V](livros/livro-5-guerras-artes-das-trevas-e-grandes-conflitos.md) | 26/12/2026 |
 | [História da Magia, Livro VI](livros/livro-6-governo-leis-e-relacoes-internacionais.md) | 26/12/2026 |
 | [História da Magia, Livro VII](livros/livro-7-historia-politica-e-sociedade-magica.md) | 26/12/2026 |
-| [História da Magia, Livro VIII](livros/livro-8-o-mundo-bruxo-em-1890.md) | 26/12/2026 |
+| [História da Magia, Livro VIII](livros/livro-8-o-mundo-bruxo-em-1890.md) | 26/12/2026, alterado em 29/12/2026 |
 | [Crônicas das Guerras Mágicas](livros/obra-5-cronicas-das-guerras-magicas.md) | 28/12/2026 |
-| [Leis avulsas](leis/leis-avulsas.md), de 1631 a 1890 | 26/12/2026 |
-| [Crimes e Penas](leis/crimes-e-penas.md), Decreto nº 4/1890 | 26/12/2026 |
-| [Código do Ministério da Magia de Atlanta](ministerio/codigo-do-ministerio.md) | 26/12/2026 |
 | [Regimento de Hogwarts](hogwarts/regimento-de-hogwarts.md) | 26/12/2026, alterado em 02/01/2027 |
-| [Matéria de Feitiços](hogwarts/materia-de-feiticos.md), do 1º ao 7º ano | 28/12/2026 |
-| [Regimento do St. Mungus](st-mungus/regimento-do-st-mungus.md) | 26/12/2026, alterado em 28/12/2026 |
+| [Matéria de Feitiços](hogwarts/materia-de-feiticos.md), do 1º ao 7º ano | 28/12/2026, alterado em 29/12/2026 |
+| [Regimento do St. Mungus](st-mungus/regimento-do-st-mungus.md) | 26/12/2026, alterado em 28/12/2026 e 29/12/2026 |
 
 ## Pastas
 

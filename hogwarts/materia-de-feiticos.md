@@ -1,6 +1,6 @@
 # Feitiços: aulas do 1º ao 7º ano
 
-Aprovado em 28/12/2026.
+Aprovado em 28/12/2026. Aula 5 do 5º ano alterada em 29/12/2026.
 
 A matéria de Feitiços tem 42 aulas, seis por ano. Só o 1º ano começa em 1º de setembro de 1890. Os outros são o plano para os anos seguintes.
 
@@ -80,5 +80,5 @@ Cada ano termina com um exame, como manda o [Regimento de Hogwarts](regimento-de
 | 2 | Precisão sob pressão | Decidir rápido sem perder o controle |
 | 3 | Pesquisa de um encantamento | Investigar a origem, o uso e os limites de um feitiço |
 | 4 | Projeto aplicado | Resolver um problema real com magia |
-| 5 | Ética, leis e feitiços proibidos | Lei de 1717, sobre as Maldições Imperdoáveis, e Decreto nº 4/1890; sem prática |
+| 5 | Ética, leis e feitiços proibidos | Lei de 1717, sobre as Maldições Imperdoáveis, e leis do Ministério em vigor; sem prática |
 | 6 | N.I.E.M. de Feitiços | Prova teórica, prática e defesa do projeto |

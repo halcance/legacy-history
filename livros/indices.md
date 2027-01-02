@@ -1,6 +1,6 @@
 # Índices de História da Magia
 
-Aprovado em 26/12/2026.
+Aprovado em 26/12/2026. Alterado em 29/12/2026.
 
 A coleção tem oito livros principais e doze obras complementares. As notas orientam quem escreve e citam segredos da lore, por isso este documento é de uso interno.
 
@@ -194,7 +194,8 @@ O livro vai até o fim de agosto de 1890. Dali em diante, quem faz a história s
 **Notas:**
 
 - No capítulo 1, Thomas avisa que participou do que vai contar e que o leitor deve desconfiar dele também.
-- O capítulo 9 fala dos voluntários como grupo. Não cita diretor, professores nem cargos.
+- No capítulo 7, Thomas conta que recusou a candidatura a Ministro.
+- O capítulo 9 fala dos voluntários como grupo e não cita nomes. O único caso particular é o do próprio Thomas, escolhido diretor.
 - O capítulo 14 apresenta os três mistérios sem dar pistas novas: quem escreveu o aviso, onde está Harrowgate e por que a maldição persiste.
 - O livro não menciona que Thomas assinou o recebimento dos sete relatórios falsos. A lore dos jogadores também não conta isso, e a descoberta fica para o RP.
 

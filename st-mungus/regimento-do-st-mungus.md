@@ -1,6 +1,6 @@
 # Regimento do Hospital St. Mungus para Doenças e Acidentes Mágicos
 
-Aprovado em 26/12/2026. Artigos 1º, 2º, 3º, 10 e 11 alterados em 28/12/2026.
+Aprovado em 26/12/2026. Artigos 1º, 2º, 3º, 10 e 11 alterados em 28/12/2026. Artigo 17 alterado em 29/12/2026.
 
 **Direção do St. Mungus**
 
@@ -75,7 +75,7 @@ Ele vale para quem trabalha no St. Mungus, para quem é tratado nele e para quem
 
 **Art. 16.** Quem trabalha no hospital guarda segredo sobre os pacientes. Nem a família sabe do caso, se o paciente não quiser. O curandeiro não revela que alguém é lobisomem.
 
-**Art. 17.** O segredo acaba quando há sinal de crime grave, como o define o Decreto nº 4/1890. Nesse caso, a direção avisa o Ministério no mesmo dia.
+**Art. 17.** O segredo acaba quando há sinal de crime grave, como o definem as leis do Ministério. Nesse caso, a direção avisa o Ministério no mesmo dia.
 
 **Art. 18.** É proibido dar Veritaserum a um paciente ou entrar na mente dele sem que ele aceite.
 
