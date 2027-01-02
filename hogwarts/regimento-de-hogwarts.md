@@ -1,6 +1,6 @@
 # Regimento da Escola de Magia e Bruxaria de Hogwarts
 
-Aprovado em 26/12/2026. Artigo 47 alterado em 29/12/2026.
+Aprovado em 26/12/2026. Artigo 47 alterado em 29/12/2026. Artigos 1º, 2º, 7º, 11, 36, 40 e 46 alterados em 02/01/2027.
 
 **Direção de Hogwarts**
 
@@ -16,16 +16,18 @@ O Regimento vale para todos os que estudam, ensinam, trabalham ou dormem em Hogw
 
 **Art. 1º** Os cargos de Hogwarts, do maior para o menor, são:
 
-1. **Direção:** governa a escola, contrata e demite, e é a única que pode expulsar.
-2. **Vice-direção:** substitui a direção, cuida das cartas de admissão e organiza os horários.
-3. **Diretor de Casa:** professor responsável por uma das quatro casas. Aconselha os seus alunos, escolhe os monitores e autoriza saídas.
-4. **Professor:** ensina, dá e tira pontos e aplica detenções.
+1. **Diretor:** governa a escola. Contrata e demite, nomeia o vice-diretor e os Diretores de Casa, abre e encerra o ano letivo. Só ele expulsa.
+2. **Vice-diretor:** cuida do dia a dia, das cartas de admissão e dos horários, e pode suspender. Na ausência do diretor, governa em seu lugar, mas não expulsa nem demite.
+3. **Diretor de Casa:** professor responsável por uma das quatro casas. Aconselha os seus alunos, escolhe e dispensa os monitores, autoriza saídas e é ouvido quando um aluno seu pode ser suspenso ou expulso.
+4. **Professor:** ensina, avalia os alunos da sua matéria, dá e tira pontos e aplica detenções.
 5. **Funcionário do castelo:** o curandeiro cuida da ala hospitalar; o bibliotecário, dos livros; o guarda-caça, dos terrenos e da orla da floresta; o zelador, dos corredores e das chaves. Todos podem parar um aluno e levá-lo a um professor.
-6. **Monitor:** aluno que ajuda a manter a ordem na sua casa e nas rondas da noite.
+6. **Monitor:** aluno que ajuda a manter a ordem na sua casa e nas rondas da noite. Leva a um professor o que não pode resolver.
+
+Neste Regimento, a direção é o diretor e o vice-diretor. O que cabe só ao diretor está dito em cada artigo.
 
 ## Capítulo II: Os professores
 
-**Art. 2º** O professor prepara as aulas, avisa quando vai faltar e registra os pontos e as detenções que der.
+**Art. 2º** O professor prepara as aulas, avisa quando vai faltar e registra os pontos e as detenções que der. Só ele dá nota na sua matéria. A direção só pode mudá-la no encerramento do ano, por escrito e com o motivo.
 
 **Art. 3º** O professor trata as quatro casas do mesmo modo, inclusive a sua.
 
@@ -35,7 +37,7 @@ O Regimento vale para todos os que estudam, ensinam, trabalham ou dormem em Hogw
 
 **Art. 6º** Aulas práticas sobre as Artes das Trevas, mesmo para ensinar defesa, precisam de autorização da direção.
 
-**Art. 7º** O professor que desrespeita o Regimento pode ser advertido, afastado ou demitido pela direção.
+**Art. 7º** O professor que desrespeita o Regimento pode ser advertido ou afastado pela direção. Só o diretor o demite.
 
 ## Capítulo III: A entrada e as casas
 
@@ -45,7 +47,7 @@ O Regimento vale para todos os que estudam, ensinam, trabalham ou dormem em Hogw
 
 **Art. 10.** O aluno dorme no dormitório da sua casa. Não entra no dormitório de outra casa nem revela a senha da sua.
 
-**Art. 11.** Em cada casa, o Diretor de Casa escolhe até dois monitores, de qualquer ano. O monitor que abusa do distintivo o perde.
+**Art. 11.** Em cada casa, o Diretor de Casa escolhe até dois monitores, de qualquer ano. O monitor cuida dos alunos da sua casa e, durante a ronda, dos de qualquer casa. Não aplica detenção, não revista e não recolhe varinha. Com autorização do professor, pode repor para um colega uma aula que já fez, e o professor confere o resultado. O monitor que abusa do distintivo o perde, por decisão do Diretor de Casa ou da direção.
 
 **Art. 12.** O aluno que tem uma condição perigosa para os outros, como a licantropia, avisa a direção. Ela guarda segredo e indica um lugar seguro para as noites de lua cheia.
 
@@ -119,7 +121,7 @@ O Regimento vale para todos os que estudam, ensinam, trabalham ou dormem em Hogw
 | Diretor de Casa | Até 50 por mérito | Até 50 por falta |
 | Direção | Sem limite | Sem limite |
 
-**Art. 36.** O monitor não tira pontos de outro monitor. Quem achar uma perda injusta reclama ao Diretor da sua Casa.
+**Art. 36.** O monitor não tira pontos de outro monitor e anota cada perda no mesmo dia, com o motivo. Quem achar um castigo injusto pode reclamar. O Diretor de Casa revê o que fez um monitor; o vice-diretor, o que fez um professor ou um Diretor de Casa. O castigo vale enquanto a queixa é examinada.
 
 **Art. 37.** No fim do ano, a casa com mais pontos ganha a Taça das Casas.
 
@@ -135,7 +137,7 @@ O Regimento vale para todos os que estudam, ensinam, trabalham ou dormem em Hogw
 | --- | --- | --- | --- |
 | **Leve** | Atraso, falta sem motivo, uniforme incompleto, barulho, desrespeito | Advertência ou perda de até 10 pontos | Professor; o monitor, até 5 pontos |
 | **Média** | Sair depois das dez, entrar na floresta, colar em exame, enfeitiçar um colega sem ferir, duelar sem professor, trazer objeto proibido | Perda de até 50 pontos e detenção | Professor ou Diretor de Casa |
-| **Grave** | Entrar em corredor amaldiçoado, ferir alguém, roubar, praticar as Artes das Trevas, abrir os portões à noite | Suspensão ou expulsão, com perda de pontos | Direção |
+| **Grave** | Entrar em corredor amaldiçoado, ferir alguém, roubar, praticar as Artes das Trevas, abrir os portões à noite | Suspensão ou expulsão, com perda de pontos | A direção suspende; só o diretor expulsa |
 
 **Art. 41.** A detenção é um trabalho útil, feito sem magia e acompanhado por alguém da escola: limpar troféus, copiar textos, cuidar das estufas ou ajudar a ala hospitalar. O Diretor de Casa também pode proibir passeios e tirar o aluno do time por um tempo.
 
@@ -147,7 +149,7 @@ O Regimento vale para todos os que estudam, ensinam, trabalham ou dormem em Hogw
 
 **Art. 45.** Antes de suspender ou expulsar, a direção ouve o aluno e o Diretor da sua Casa. O aluno pode levar testemunhas. A decisão é escrita e diz o motivo.
 
-**Art. 46.** O aluno suspenso deixa as aulas e os jogos pelo tempo marcado. O expulso deixa o castelo e não volta sem permissão da direção.
+**Art. 46.** O aluno suspenso deixa as aulas e os jogos pelo tempo marcado. O expulso deixa o castelo e não volta sem permissão do diretor.
 
 **Art. 47.** O castigo da escola não substitui a lei. Se houver um crime médio ou grave, como os definem as leis do Ministério, a direção avisa o Ministério no mesmo dia.
 
