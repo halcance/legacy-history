@@ -1,6 +1,6 @@
 # Regimento da Escola de Magia e Bruxaria de Hogwarts
 
-Aprovado em 26/12/2026. Alterado em 02/01/2027 (arts. 1, 2, 7, 11, 36, 40 e 46).
+Aprovado em 26/12/2026. Alterado em 02/01/2027 (arts. 1, 2, 7, 11, 11-A, 35, 36, 37, 40, 41 e 46).
 
 **Direção de Hogwarts**
 
@@ -21,7 +21,8 @@ O Regimento vale para todos os que estudam, ensinam, trabalham ou dormem em Hogw
 3. **Diretor de Casa:** professor responsável por uma das quatro casas. Aconselha os seus alunos, orienta a escolha da carreira a partir do quinto ano, escolhe e dispensa os monitores e autoriza saídas. Pode pedir a suspensão ou a expulsão de um aluno e é ouvido quando o caso é da sua casa.
 4. **Professor:** ensina, avalia os alunos da sua matéria, dá e tira pontos e aplica detenções. Pode fazer ronda nos corredores à noite.
 5. **Funcionário do castelo:** o curandeiro cuida da ala hospitalar e pode impedir qualquer pessoa, até o diretor, de perturbar um doente; o bibliotecário cuida dos livros; o guarda-caça, dos terrenos, dos animais e da orla da floresta; o zelador, dos corredores e das chaves, e faz ronda. Todos podem parar um aluno e levá-lo a um professor, mas não o castigam.
-6. **Monitor:** aluno que ajuda a manter a ordem na sua casa e nas rondas da noite. Leva a um professor o que não pode resolver.
+6. **Monitor-Chefe:** aluno do sétimo ano que lidera os monitores e fala pelos alunos diante da direção.
+7. **Monitor:** aluno que orienta os novatos e ajuda a manter a ordem na sua casa e nas rondas da noite. Leva a um professor o que não pode resolver.
 
 Neste Regimento, a direção é o diretor e o vice-diretor. O que cabe só ao diretor está dito em cada artigo.
 
@@ -47,7 +48,9 @@ Neste Regimento, a direção é o diretor e o vice-diretor. O que cabe só ao di
 
 **Art. 10.** O aluno dorme no dormitório da sua casa. Não entra no dormitório de outra casa nem revela a senha da sua.
 
-**Art. 11.** Em cada casa, o Diretor de Casa escolhe até dois monitores, de qualquer ano. O monitor cuida dos alunos da sua casa e, durante a ronda, dos de qualquer casa. Não aplica detenção, não revista e não recolhe varinha. Com autorização do professor, pode repor para um colega uma aula que já fez, e o professor confere o resultado. O monitor que abusa do distintivo o perde, por decisão do Diretor de Casa ou da direção.
+**Art. 11.** Em cada casa, o Diretor de Casa escolhe até dois monitores de cada ano, do quinto ao sétimo. Enquanto essas turmas não existirem, escolhe até dois, de qualquer ano. O monitor pode mandar cumprir o Regimento: na sua casa, a qualquer hora; nas outras, durante a ronda. Chama a atenção, mas não tira pontos, não aplica detenção, não revista e não recolhe varinha. Com autorização do professor, pode repor para um colega uma aula que já fez, e o professor confere o resultado. O monitor que abusa do distintivo o perde, por decisão do Diretor de Casa ou da direção.
+
+**Art. 11-A.** Quando houver sétimo ano, o diretor ouve os Diretores de Casa e escolhe nele dois Monitores-Chefes, que não precisam ter sido monitores. Eles organizam as rondas, dão ordens aos monitores, ajudam os professores em uma emergência e levam os casos direto à direção. Têm os mesmos limites do monitor. Até lá, o vice-diretor organiza as rondas.
 
 **Art. 12.** O aluno que tem uma condição perigosa para os outros, como a licantropia, avisa a direção. Ela guarda segredo e indica um lugar seguro para as noites de lua cheia.
 
@@ -116,14 +119,15 @@ Neste Regimento, a direção é o diretor e o vice-diretor. O que cabe só ao di
 
 | Quem | Pode dar | Pode tirar |
 | --- | --- | --- |
-| Monitor | Nenhum | Até 5 por falta |
 | Professor | Até 20 por mérito | Até 50 por falta |
 | Diretor de Casa | Até 50 por mérito | Até 50 por falta |
 | Direção | Sem limite | Sem limite |
 
-**Art. 36.** O monitor não tira pontos de outro monitor e anota cada perda no mesmo dia, com o motivo. Quem achar um castigo injusto pode reclamar. O Diretor de Casa revê o que fez um monitor; o vice-diretor, o que fez um professor ou um Diretor de Casa. O diretor pode rever qualquer caso, e a decisão dele é a última. O castigo vale enquanto a queixa é examinada.
+Os pontos aparecem na mesma hora nas quatro ampulhetas do Saguão de Entrada: rubis para a Grifinória, esmeraldas para a Sonserina, safiras para a Corvinal e diamantes amarelos para a Lufa-Lufa. Cada vitória no quadribol vale cinquenta pontos.
 
-**Art. 37.** No fim do ano, a casa com mais pontos ganha a Taça das Casas.
+**Art. 36.** Quem achar um castigo injusto pode reclamar ao vice-diretor. O diretor pode rever qualquer caso, e a decisão dele é a última. O castigo vale enquanto a queixa é examinada.
+
+**Art. 37.** No banquete de encerramento, a casa com mais pontos recebe a Taça das Casas.
 
 **Art. 38.** Cada casa pode formar um time de quadribol, com alunos de qualquer ano. O Diretor de Casa escolhe o capitão. Se faltarem jogadores, a direção pode permitir times misturados.
 
@@ -135,11 +139,11 @@ Neste Regimento, a direção é o diretor e o vice-diretor. O que cabe só ao di
 
 | Falta | Exemplos | Castigo | Quem decide |
 | --- | --- | --- | --- |
-| **Leve** | Atraso, falta sem motivo, uniforme incompleto, barulho, desrespeito | Advertência ou perda de até 10 pontos | Professor; o monitor, até 5 pontos |
+| **Leve** | Atraso, falta sem motivo, uniforme incompleto, barulho, desrespeito | Advertência ou perda de até 10 pontos | Professor |
 | **Média** | Sair depois das dez, entrar na floresta, colar em exame, enfeitiçar um colega sem ferir, duelar sem professor, trazer objeto proibido | Perda de até 50 pontos e detenção | Professor ou Diretor de Casa |
 | **Grave** | Entrar em corredor amaldiçoado, ferir alguém, roubar, praticar as Artes das Trevas, abrir os portões à noite | Suspensão ou expulsão, com perda de pontos | O diretor |
 
-**Art. 41.** A detenção é um trabalho útil, feito sem magia e acompanhado por alguém da escola: limpar troféus, copiar textos, cuidar das estufas ou ajudar a ala hospitalar. O Diretor de Casa também pode proibir passeios e tirar o aluno do time por um tempo.
+**Art. 41.** A detenção é cumprida sem magia, à noite, antes das dez, ou no fim de semana, com um professor ou funcionário presente. Pode ser um trabalho, como limpar troféus e caldeirões, organizar arquivos, preparar ingredientes, cuidar das estufas ou ajudar a ala hospitalar; a cópia de uma frase; ou estudo em uma sala vigiada. Com o guarda-caça, o aluno vai só até a orla da floresta. O Diretor de Casa também pode proibir passeios e tirar o aluno do time por um tempo.
 
 **Art. 42.** Quem repete uma falta pode receber o castigo do tipo seguinte. Quem confessa pode receber um menor.
 
