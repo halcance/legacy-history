@@ -1,6 +1,6 @@
 # Regimento da Escola de Magia e Bruxaria de Hogwarts
 
-Aprovado em 26/12/2026. Alterado em 02/01/2027 (arts. 1, 2, 7, 11, 11-A, 35, 36, 37, 40, 41 e 46).
+Aprovado em 26/12/2026. Alterado em 02/01/2027 (arts. 1, 2, 7, 11, 11-A, 35, 36, 37, 40, 41 e 46; capítulo IX).
 
 **Direção de Hogwarts**
 
@@ -125,7 +125,7 @@ Neste Regimento, a direção é o diretor e o vice-diretor. O que cabe só ao di
 
 Os pontos aparecem na mesma hora nas quatro ampulhetas do Saguão de Entrada: rubis para a Grifinória, esmeraldas para a Sonserina, safiras para a Corvinal e diamantes amarelos para a Lufa-Lufa. Cada vitória no quadribol vale cinquenta pontos.
 
-**Art. 36.** Quem achar um castigo injusto pode reclamar ao vice-diretor. O diretor pode rever qualquer caso, e a decisão dele é a última. O castigo vale enquanto a queixa é examinada.
+**Art. 36.** Quem achar um castigo injusto pode reclamar ao vice-diretor. O diretor pode rever qualquer caso, e a decisão dele é a última, salvo o recurso do artigo 51. O castigo vale enquanto a queixa é examinada.
 
 **Art. 37.** No banquete de encerramento, a casa com mais pontos recebe a Taça das Casas.
 
@@ -156,5 +156,17 @@ Os pontos aparecem na mesma hora nas quatro ampulhetas do Saguão de Entrada: ru
 **Art. 46.** O aluno suspenso deixa as aulas e os jogos pelo tempo marcado. O expulso deixa o castelo e não volta sem permissão do diretor.
 
 **Art. 47.** O castigo da escola não substitui a lei. Se houver um crime médio ou grave, como os define o Decreto nº 4/1890, a direção avisa o Ministério no mesmo dia.
+
+## Capítulo IX: O Conselho dos Governadores
+
+**Art. 48.** O Conselho dos Governadores guarda a escola acima de qualquer cargo. É criado nesta reabertura, para que nunca mais a vontade de um só mantenha Hogwarts fechada. Tem de três a sete membros.
+
+**Art. 49.** Pode ser governador o bruxo adulto que não estuda, não ensina nem trabalha em Hogwarts. O Ministro da Magia não pode ser governador. O Conselho escolhe os seus novos membros.
+
+**Art. 50.** O Conselho nomeia o diretor. Por maioria, pode afastá-lo enquanto examina uma acusação. Para demiti-lo, ouve primeiro a sua defesa e precisa de dois terços dos membros, nunca menos de três votos. A decisão é escrita e diz o motivo. O vice-diretor governa a escola até o fim do caso ou até a nova nomeação.
+
+**Art. 51.** O aluno expulso pode recorrer ao Conselho, que mantém ou desfaz a expulsão por maioria. O Conselho não castiga alunos, não muda notas e não dá ordens aos professores.
+
+**Art. 52.** O diretor que reabriu a escola continua no cargo.
 
 *A Direção de Hogwarts*
