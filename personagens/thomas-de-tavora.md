@@ -137,7 +137,7 @@ Na primeira aula, antes de dizer o próprio nome, escreveu no quadro: “Primeir
 - **Convicção:** a autoridade vem da lei, não do sangue nem do cargo.
 - **Ambição:** quer deixar instituições que durem mais do que ele.
 - **Defeito:** controla demais. Quando acredita que a ordem está em risco, fica inflexível e centraliza tudo em si.
-- **Contradição:** defende limites para o poder, mas dirige uma escola em que a última palavra é a dele.
+- **Contradição:** defende limites para o poder, mas quer cuidar sozinho de cada porta do castelo.
 
 ## Pessoas da história
 
